@@ -1,0 +1,11 @@
+# Github Events Small Test (Minified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1020-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,2098.66,0.166187,81.0582ms,1691,160,260.925,768.425,0.0308978,1.13696,Win,true
+Glaze,1943.2,0.137369,87.7886ms,1691,30,38.9897,829.9,0.0401494,1.23105,Loss,true
+simdjson (reflection),1744.6,0.179701,94.7245ms,1691,80,220.744,924.375,0.292945,1.37759,Loss,true
+Jsonifier (two-stage),1534.63,0.104012,108.056ms,1691,160,191.147,1050.85,0.0952517,1.57009,Loss,true
+simdjson (ondemand),1228.7,0.252112,134.334ms,1691,4890,53542.1,1312.5,0.0235333,1.9711,Loss,true

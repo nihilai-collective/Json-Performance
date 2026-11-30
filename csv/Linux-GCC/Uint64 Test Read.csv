@@ -1,0 +1,10 @@
+# Uint64 Test Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1020-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,1733.48,0.152129,73.9545ms,1213,30,30.9195,667.333,0.0949953,1.37175,Win,true
+simdjson (reflection),994.675,0.0705428,118.231ms,1213,40,26.9231,1163,0.268694,2.43108,Loss,true
+Glaze,950.481,0.077436,127.226ms,1213,80,71.0576,1217.08,0.0205368,2.54044,Loss,true
+simdjson (ondemand),306.748,0.0587062,385.137ms,1213,160,784.233,3771.19,0.374304,8.01425,Loss,true

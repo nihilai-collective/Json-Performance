@@ -1,0 +1,10 @@
+# Marine IK Reverse Test (Minified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1020-azure
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,738.109,0.234184,7462.76ms,1834197,40,1.23205e+09,2.36988e+06,0.135663,3.35403,Win,true
+Jsonifier (two-stage),664.891,0.204791,8089.21ms,1834197,40,1.16111e+09,2.63085e+06,0.000647768,3.72311,Loss,true
+Glaze,582.608,0.286223,8919.23ms,1834197,30,2.21549e+09,3.00241e+06,2.50943,4.24885,Loss,false
+simdjson (ondemand),516.031,0.160854,10290.7ms,1834197,160,4.75692e+09,3.38977e+06,0.935242,4.79702,Loss,true
