@@ -1,0 +1,11 @@
+# Marine IK Reverse Test (Prettified) Read (Reused) Test Results 
+#**CPU:** Intel(R) Core(TM) i9-14900KF-AVX2
+#**OS:** Linux-7.0.0-44-generic
+#**Compiler:** GCC-16.2.1
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier (two-stage),2660.05,0.0644694,8903.45ms,7351818,160,4.61996e+08,2.63576e+06,0.259699,1.88381,7.78122,1.36176,0.0106297,0.0547913,0.000553786,Win,true
+simdjson (reflection),2647.23,0.124386,8839.27ms,7351818,160,1.73646e+09,2.64851e+06,0.127874,1.8859,8.30599,1.34337,0.00655853,0.0520192,0.00146311,Loss,true
+Jsonifier,2454.44,0.1158,9586.7ms,7351818,30,3.28263e+08,2.85655e+06,0.264112,2.05371,7.83402,1.70633,0.0077805,0.0273714,0.00359436,Loss,true
+simdjson (ondemand),2167.68,0.148328,5218.01ms,7351818,30,6.90509e+08,3.23445e+06,0.0378963,2.29763,9.62643,1.64618,0.00782683,0.0537422,0.000571423,Tie,true
+Glaze,2163.31,0.16113,5233.33ms,7351818,40,1.09085e+09,3.24098e+06,0.149732,2.32165,10.4899,2.06504,0.00866054,0.0271855,0.00116121,Tie,true

@@ -1,0 +1,12 @@
+
+----
+### Twitter Small Test (Minified) Write (Reused) Results [(Here is the data we used for this test)](https://github.com/nihilai-collective/Jsonifier-Data/blob/c37ef2097d0e19366051fe1a466e4f4dc337359b/corpus-files/Twitter%20Small%20Test%20%28Minified%29.json):
+
+<p align="left"><a href="./graphs/macOS-GCC/Twitter%20Small%20Test%20%28Minified%29%20Write%20%28Reused%29_Results.png" target="_blank"><img src="./graphs/macOS-GCC/Twitter%20Small%20Test%20%28Minified%29%20Write%20%28Reused%29_Results.png?raw=true" 
+alt="" width="1200"/></a></p>
+
+| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
+| Jsonifier | 11910 | 2.57272 | 26.8559ms | 2963 | 4890 | 182195 | 237.258 | 0.101862 | 1(Win) | true |
+| simdjson (reflection) | 9546.51 | 2.2147 | 32.478ms | 2963 | 4890 | 210142 | 295.997 | 0.644926 | 2(Loss) | true |
+| Glaze | 3947.11 | 1.30112 | 78.5339ms | 2963 | 2560 | 222115 | 715.9 | 1.39118 | 3(Loss) | true |

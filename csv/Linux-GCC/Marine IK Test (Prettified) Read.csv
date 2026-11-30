@@ -1,0 +1,11 @@
+# Marine IK Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Core(TM) i9-14900KF-AVX2
+#**OS:** Linux-7.0.0-44-generic
+#**Compiler:** GCC-16.2.1
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier (two-stage),2437.24,0.0657902,8975.96ms,7351818,160,5.73108e+08,2.87671e+06,0.0618952,2.05627,8.47601,1.51541,0.0116039,0.0618149,0.00114194,Win,true
+simdjson (reflection),2371.83,0.102084,9206.41ms,7351818,80,7.28506e+08,2.95605e+06,0.137301,2.10052,9.07327,1.53435,0.00784025,0.0587459,0.000914372,Loss,true
+Jsonifier,2317.62,0.140371,9404.17ms,7351818,40,7.21312e+08,3.02519e+06,0.0634851,2.1627,8.43565,1.83897,0.00813768,0.0344276,0.000294179,Loss,true
+simdjson (ondemand),2044.06,0.17044,5167.76ms,7351818,40,1.36711e+09,3.43005e+06,0.364356,2.44581,10.2346,1.81768,0.00904631,0.061305,0.00070824,Loss,true
+Glaze,2019.81,0.126852,5266.78ms,7351818,30,5.8168e+08,3.47124e+06,0.49915,2.49552,11.2337,2.23732,0.00905722,0.0336965,0.000498262,Loss,true
