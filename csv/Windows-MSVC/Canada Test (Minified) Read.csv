@@ -1,0 +1,10 @@
+# Canada Test (Minified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Windows-10.0.26100
+#**Compiler:** MSVC-19.52.37029.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,587.587,1.00025,5492.59ms,2251027,80,1.06838e+11,3.6535e+06,6.21086,4.21348,Win,false
+Jsonifier (two-stage),560.433,0.751608,5852.21ms,2251027,80,6.63112e+10,3.83051e+06,0.721455,4.41767,Loss,true
+simdjson (ondemand),192.061,1.59237,7683.13ms,2251027,30,9.5037e+11,1.11774e+07,0.853299,12.8907,Loss,true
+Glaze,179.524,0.994814,8393.58ms,2251027,40,5.66058e+11,1.1958e+07,1.34263,13.791,Loss,true
