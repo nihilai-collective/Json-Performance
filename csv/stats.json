@@ -1,0 +1,4414 @@
+{
+  "library": "jsonifier",
+  "branch": "stage-1-parsing-main",
+  "generatedAt": "2026-12-01T12:30:36.1464874Z",
+  "summary": {
+    "Jsonifier (stage-1)": {
+      "wins": 121,
+      "ties": 0,
+      "losses": 4
+    },
+    "simdjson (stage-1)": {
+      "wins": 4,
+      "ties": 0,
+      "losses": 121
+    }
+  },
+  "platforms": {
+    "linux-clang": {
+      "cpu": "Intel(R) Core(TM) i9-14900KF-AVX2",
+      "os": "Linux-7.0.0-44-generic",
+      "compiler": "Clang-24.0.0",
+      "harness": {
+        "clearCpuCachesBeforeIterations": true,
+        "measuredIterationCount": 100,
+        "maxIterationCount": 100000,
+        "maxTimeInS": 5.0,
+        "convergenceThreshold": 2.5,
+        "rseThreshold": 5.0,
+        "maxK": 100000,
+        "minK": 30
+      },
+      "wtl": {
+        "Jsonifier (stage-1)": {
+          "wins": 25,
+          "ties": 0,
+          "losses": 0
+        },
+        "simdjson (stage-1)": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 25
+        }
+      },
+      "tests": [
+        {
+          "name": "Apache Builds Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 16730.2,
+              "rse": 0.0408738,
+              "windowDuration": "1258.72ms",
+              "fileSizeBytes": 94653,
+              "windowSamplesK": 80,
+              "variance": 389.088,
+              "latencyNs": 5395.52,
+              "cyclesPerByte": 0.31017,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 13550.6,
+              "rse": 0.0556568,
+              "windowDuration": "1382.49ms",
+              "fileSizeBytes": 94653,
+              "windowSamplesK": 30,
+              "variance": 412.392,
+              "latencyNs": 6661.57,
+              "cyclesPerByte": 0.382674,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Apache Builds Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 16272.0,
+              "rse": 0.037656,
+              "windowDuration": "1449.88ms",
+              "fileSizeBytes": 124597,
+              "windowSamplesK": 4890,
+              "variance": 36975.1,
+              "latencyNs": 7302.41,
+              "cyclesPerByte": 0.316839,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 14725.6,
+              "rse": 0.0129838,
+              "windowDuration": "1526.33ms",
+              "fileSizeBytes": 124597,
+              "windowSamplesK": 160,
+              "variance": 175.628,
+              "latencyNs": 8069.29,
+              "cyclesPerByte": 0.351633,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Bool Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 1503.37,
+              "rse": 0.0494458,
+              "windowDuration": "763.988ms",
+              "fileSizeBytes": 905,
+              "windowSamplesK": 640,
+              "variance": 51.5705,
+              "latencyNs": 574.092,
+              "cyclesPerByte": 3.66201,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 1084.58,
+              "rse": 0.0719244,
+              "windowDuration": "805.869ms",
+              "fileSizeBytes": 905,
+              "windowSamplesK": 2560,
+              "variance": 838.62,
+              "latencyNs": 795.768,
+              "cyclesPerByte": 4.98227,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Canada Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 13690.2,
+              "rse": 0.0424623,
+              "windowDuration": "8431.73ms",
+              "fileSizeBytes": 2251027,
+              "windowSamplesK": 320,
+              "variance": 1418740.0,
+              "latencyNs": 156809.0,
+              "cyclesPerByte": 0.369318,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 11953.9,
+              "rse": 0.0719699,
+              "windowDuration": "9571.09ms",
+              "fileSizeBytes": 2251027,
+              "windowSamplesK": 160,
+              "variance": 2672770.0,
+              "latencyNs": 179585.0,
+              "cyclesPerByte": 0.42825,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Canada Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 17844.1,
+              "rse": 0.0353287,
+              "windowDuration": "7567.3ms",
+              "fileSizeBytes": 5373214,
+              "windowSamplesK": 1280,
+              "variance": 13174800.0,
+              "latencyNs": 287170.0,
+              "cyclesPerByte": 0.282562,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 15264.6,
+              "rse": 0.0297098,
+              "windowDuration": "8761.35ms",
+              "fileSizeBytes": 5373214,
+              "windowSamplesK": 640,
+              "variance": 6366150.0,
+              "latencyNs": 335698.0,
+              "cyclesPerByte": 0.331739,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "CitmCatalog Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 10738.9,
+              "rse": 0.0178837,
+              "windowDuration": "5181.76ms",
+              "fileSizeBytes": 500299,
+              "windowSamplesK": 4890,
+              "variance": 308721.0,
+              "latencyNs": 44429.5,
+              "cyclesPerByte": 0.473639,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 9386.08,
+              "rse": 0.035462,
+              "windowDuration": "5808.49ms",
+              "fileSizeBytes": 500299,
+              "windowSamplesK": 1280,
+              "variance": 415938.0,
+              "latencyNs": 50833.0,
+              "cyclesPerByte": 0.540702,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "CitmCatalog Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 15195.2,
+              "rse": 0.0254887,
+              "windowDuration": "7988.27ms",
+              "fileSizeBytes": 1151920,
+              "windowSamplesK": 1280,
+              "variance": 434647.0,
+              "latencyNs": 72296.2,
+              "cyclesPerByte": 0.33289,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 13835.3,
+              "rse": 0.0192682,
+              "windowDuration": "8756.34ms",
+              "fileSizeBytes": 1151920,
+              "windowSamplesK": 2560,
+              "variance": 599230.0,
+              "latencyNs": 79402.6,
+              "cyclesPerByte": 0.367126,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Discord Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 11505.2,
+              "rse": 0.0437483,
+              "windowDuration": "1187.63ms",
+              "fileSizeBytes": 56369,
+              "windowSamplesK": 4890,
+              "variance": 20432.5,
+              "latencyNs": 4672.46,
+              "cyclesPerByte": 0.448656,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 10348.5,
+              "rse": 0.0361325,
+              "windowDuration": "1235.16ms",
+              "fileSizeBytes": 56369,
+              "windowSamplesK": 40,
+              "variance": 140.922,
+              "latencyNs": 5194.73,
+              "cyclesPerByte": 0.501684,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Discord Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 13656.1,
+              "rse": 0.0554076,
+              "windowDuration": "1303.42ms",
+              "fileSizeBytes": 83958,
+              "windowSamplesK": 2560,
+              "variance": 27017.9,
+              "latencyNs": 5863.23,
+              "cyclesPerByte": 0.376801,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 12565.9,
+              "rse": 0.0271715,
+              "windowDuration": "1354.75ms",
+              "fileSizeBytes": 83958,
+              "windowSamplesK": 4890,
+              "variance": 14658.0,
+              "latencyNs": 6371.9,
+              "cyclesPerByte": 0.410385,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Double Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 2810.42,
+              "rse": 0.0670748,
+              "windowDuration": "770.193ms",
+              "fileSizeBytes": 1811,
+              "windowSamplesK": 4890,
+              "variance": 830.85,
+              "latencyNs": 614.537,
+              "cyclesPerByte": 1.94983,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 1300.67,
+              "rse": 0.0933985,
+              "windowDuration": "840.494ms",
+              "fileSizeBytes": 1811,
+              "windowSamplesK": 2560,
+              "variance": 3937.53,
+              "latencyNs": 1327.86,
+              "cyclesPerByte": 4.07107,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Github Events Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 17644.8,
+              "rse": 0.0620674,
+              "windowDuration": "1008.83ms",
+              "fileSizeBytes": 53331,
+              "windowSamplesK": 640,
+              "variance": 2048.48,
+              "latencyNs": 2882.45,
+              "cyclesPerByte": 0.295991,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 15349.2,
+              "rse": 0.0339221,
+              "windowDuration": "1058.41ms",
+              "fileSizeBytes": 53331,
+              "windowSamplesK": 4890,
+              "variance": 6178.21,
+              "latencyNs": 3313.56,
+              "cyclesPerByte": 0.337893,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Github Events Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 17559.6,
+              "rse": 0.023299,
+              "windowDuration": "1071.58ms",
+              "fileSizeBytes": 65103,
+              "windowSamplesK": 320,
+              "variance": 217.17,
+              "latencyNs": 3535.8,
+              "cyclesPerByte": 0.296713,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 16104.4,
+              "rse": 0.0198947,
+              "windowDuration": "1101.26ms",
+              "fileSizeBytes": 65103,
+              "windowSamplesK": 80,
+              "variance": 47.0627,
+              "latencyNs": 3855.28,
+              "cyclesPerByte": 0.323293,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Google Maps Response Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 10384.7,
+              "rse": 0.0672309,
+              "windowDuration": "820.313ms",
+              "fileSizeBytes": 11812,
+              "windowSamplesK": 640,
+              "variance": 340.389,
+              "latencyNs": 1084.75,
+              "cyclesPerByte": 0.513992,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 9508.15,
+              "rse": 0.0168156,
+              "windowDuration": "828.934ms",
+              "fileSizeBytes": 11812,
+              "windowSamplesK": 640,
+              "variance": 25.4014,
+              "latencyNs": 1184.75,
+              "cyclesPerByte": 0.560365,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Google Maps Response Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 15023.5,
+              "rse": 0.0240661,
+              "windowDuration": "875.511ms",
+              "fileSizeBytes": 25388,
+              "windowSamplesK": 1280,
+              "variance": 192.549,
+              "latencyNs": 1611.61,
+              "cyclesPerByte": 0.351436,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 13762.9,
+              "rse": 0.0183387,
+              "windowDuration": "888.938ms",
+              "fileSizeBytes": 25388,
+              "windowSamplesK": 320,
+              "variance": 33.3062,
+              "latencyNs": 1759.22,
+              "cyclesPerByte": 0.38297,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Instruments Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 11235.9,
+              "rse": 0.0808244,
+              "windowDuration": "1649.49ms",
+              "fileSizeBytes": 108313,
+              "windowSamplesK": 640,
+              "variance": 35335.5,
+              "latencyNs": 9193.34,
+              "cyclesPerByte": 0.459359,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 9918.31,
+              "rse": 0.0263436,
+              "windowDuration": "1758.29ms",
+              "fileSizeBytes": 108313,
+              "windowSamplesK": 2560,
+              "variance": 19269.7,
+              "latencyNs": 10414.6,
+              "cyclesPerByte": 0.515303,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Instruments Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 14147.1,
+              "rse": 0.0493792,
+              "windowDuration": "1963.51ms",
+              "fileSizeBytes": 183677,
+              "windowSamplesK": 1280,
+              "variance": 47849.1,
+              "latencyNs": 12381.9,
+              "cyclesPerByte": 0.362882,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 12767.8,
+              "rse": 0.022941,
+              "windowDuration": "2089.38ms",
+              "fileSizeBytes": 183677,
+              "windowSamplesK": 4890,
+              "variance": 48440.8,
+              "latencyNs": 13719.5,
+              "cyclesPerByte": 0.400136,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Int64 Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 1903.33,
+              "rse": 0.0298657,
+              "windowDuration": "773.696ms",
+              "fileSizeBytes": 1313,
+              "windowSamplesK": 2560,
+              "variance": 98.8297,
+              "latencyNs": 657.887,
+              "cyclesPerByte": 2.85747,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 1046.02,
+              "rse": 0.0454143,
+              "windowDuration": "828.667ms",
+              "fileSizeBytes": 1313,
+              "windowSamplesK": 2560,
+              "variance": 756.618,
+              "latencyNs": 1197.09,
+              "cyclesPerByte": 5.07741,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Marine IK Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7434.53,
+              "rse": 0.0604952,
+              "windowDuration": "6250.98ms",
+              "fileSizeBytes": 1834197,
+              "windowSamplesK": 1280,
+              "variance": 25932000.0,
+              "latencyNs": 235284.0,
+              "cyclesPerByte": 0.686499,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6934.69,
+              "rse": 0.0312739,
+              "windowDuration": "6662.82ms",
+              "fileSizeBytes": 1834197,
+              "windowSamplesK": 1280,
+              "variance": 7965460.0,
+              "latencyNs": 252243.0,
+              "cyclesPerByte": 0.734169,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Marine IK Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 13700.5,
+              "rse": 0.112359,
+              "windowDuration": "6634.62ms",
+              "fileSizeBytes": 7351818,
+              "windowSamplesK": 160,
+              "variance": 52899700.0,
+              "latencyNs": 511751.0,
+              "cyclesPerByte": 0.368861,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 13385.9,
+              "rse": 0.209872,
+              "windowDuration": "6731.54ms",
+              "fileSizeBytes": 7351818,
+              "windowSamplesK": 40,
+              "variance": 48335500.0,
+              "latencyNs": 523780.0,
+              "cyclesPerByte": 0.380677,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Random Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 13079.5,
+              "rse": 0.0586686,
+              "windowDuration": "4051.41ms",
+              "fileSizeBytes": 461466,
+              "windowSamplesK": 30,
+              "variance": 11690.5,
+              "latencyNs": 33647.3,
+              "cyclesPerByte": 0.387144,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 11437.9,
+              "rse": 0.0306838,
+              "windowDuration": "4557.15ms",
+              "fileSizeBytes": 461466,
+              "windowSamplesK": 1280,
+              "variance": 178409.0,
+              "latencyNs": 38476.3,
+              "cyclesPerByte": 0.443554,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Random Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 15413.1,
+              "rse": 0.0362215,
+              "windowDuration": "5238.93ms",
+              "fileSizeBytes": 728486,
+              "windowSamplesK": 640,
+              "variance": 170598.0,
+              "latencyNs": 45074.5,
+              "cyclesPerByte": 0.328726,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 13609.6,
+              "rse": 0.05742,
+              "windowDuration": "5797.5ms",
+              "fileSizeBytes": 728486,
+              "windowSamplesK": 320,
+              "variance": 274932.0,
+              "latencyNs": 51047.5,
+              "cyclesPerByte": 0.372973,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "String Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 3716.71,
+              "rse": 0.143255,
+              "windowDuration": "824.124ms",
+              "fileSizeBytes": 4215,
+              "windowSamplesK": 160,
+              "variance": 384.074,
+              "latencyNs": 1081.53,
+              "cyclesPerByte": 1.43585,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 3198.31,
+              "rse": 0.0965906,
+              "windowDuration": "839.324ms",
+              "fileSizeBytes": 4215,
+              "windowSamplesK": 30,
+              "variance": 44.2126,
+              "latencyNs": 1256.83,
+              "cyclesPerByte": 1.63098,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Twitter Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 15756.5,
+              "rse": 0.0347574,
+              "windowDuration": "3560.08ms",
+              "fileSizeBytes": 466906,
+              "windowSamplesK": 4890,
+              "variance": 471783.0,
+              "latencyNs": 28259.9,
+              "cyclesPerByte": 0.320254,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 13949.4,
+              "rse": 0.0870423,
+              "windowDuration": "3950.14ms",
+              "fileSizeBytes": 466906,
+              "windowSamplesK": 40,
+              "variance": 30879.2,
+              "latencyNs": 31920.7,
+              "cyclesPerByte": 0.369487,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Twitter Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 16854.3,
+              "rse": 0.0470094,
+              "windowDuration": "4312.25ms",
+              "fileSizeBytes": 631514,
+              "windowSamplesK": 320,
+              "variance": 90295.1,
+              "latencyNs": 35733.3,
+              "cyclesPerByte": 0.30011,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 15165.5,
+              "rse": 0.0330303,
+              "windowDuration": "4708.5ms",
+              "fileSizeBytes": 631514,
+              "windowSamplesK": 2560,
+              "variance": 440468.0,
+              "latencyNs": 39712.3,
+              "cyclesPerByte": 0.336698,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Uint64 Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 1829.88,
+              "rse": 0.0783544,
+              "windowDuration": "770.098ms",
+              "fileSizeBytes": 1213,
+              "windowSamplesK": 320,
+              "variance": 78.5147,
+              "latencyNs": 632.175,
+              "cyclesPerByte": 2.99286,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 971.908,
+              "rse": 0.056837,
+              "windowDuration": "825.649ms",
+              "fileSizeBytes": 1213,
+              "windowSamplesK": 320,
+              "variance": 146.448,
+              "latencyNs": 1190.24,
+              "cyclesPerByte": 5.47441,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        }
+      ]
+    },
+    "linux-gcc": {
+      "cpu": "Intel(R) Core(TM) i9-14900KF-AVX2",
+      "os": "Linux-7.0.0-44-generic",
+      "compiler": "GCC-16.2.1",
+      "harness": {
+        "clearCpuCachesBeforeIterations": true,
+        "measuredIterationCount": 100,
+        "maxIterationCount": 100000,
+        "maxTimeInS": 5.0,
+        "convergenceThreshold": 2.5,
+        "rseThreshold": 5.0,
+        "maxK": 100000,
+        "minK": 30
+      },
+      "wtl": {
+        "Jsonifier (stage-1)": {
+          "wins": 25,
+          "ties": 0,
+          "losses": 0
+        },
+        "simdjson (stage-1)": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 25
+        }
+      },
+      "tests": [
+        {
+          "name": "Apache Builds Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 16746.5,
+              "rse": 0.0617302,
+              "windowDuration": "1257.16ms",
+              "fileSizeBytes": 94653,
+              "windowSamplesK": 40,
+              "variance": 442.871,
+              "latencyNs": 5390.27,
+              "cyclesPerByte": 0.309982,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 13962.6,
+              "rse": 0.0299423,
+              "windowDuration": "1364.03ms",
+              "fileSizeBytes": 94653,
+              "windowSamplesK": 1280,
+              "variance": 4796.37,
+              "latencyNs": 6464.97,
+              "cyclesPerByte": 0.371069,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Apache Builds Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 15905.1,
+              "rse": 0.0272602,
+              "windowDuration": "1463.7ms",
+              "fileSizeBytes": 124597,
+              "windowSamplesK": 2560,
+              "variance": 10617.9,
+              "latencyNs": 7470.86,
+              "cyclesPerByte": 0.324242,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 14710.1,
+              "rse": 0.0365582,
+              "windowDuration": "1525.21ms",
+              "fileSizeBytes": 124597,
+              "windowSamplesK": 40,
+              "variance": 348.831,
+              "latencyNs": 8077.8,
+              "cyclesPerByte": 0.352224,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Bool Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 2192.06,
+              "rse": 0.0690238,
+              "windowDuration": "744.315ms",
+              "fileSizeBytes": 905,
+              "windowSamplesK": 1280,
+              "variance": 94.5362,
+              "latencyNs": 393.727,
+              "cyclesPerByte": 2.59282,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 1074.73,
+              "rse": 0.130973,
+              "windowDuration": "786.179ms",
+              "fileSizeBytes": 905,
+              "windowSamplesK": 320,
+              "variance": 354.006,
+              "latencyNs": 803.059,
+              "cyclesPerByte": 5.02565,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Canada Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 14224.1,
+              "rse": 0.0386838,
+              "windowDuration": "8129.14ms",
+              "fileSizeBytes": 2251027,
+              "windowSamplesK": 640,
+              "variance": 2181480.0,
+              "latencyNs": 150924.0,
+              "cyclesPerByte": 0.355552,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 11744.6,
+              "rse": 0.0225982,
+              "windowDuration": "9795.26ms",
+              "fileSizeBytes": 2251027,
+              "windowSamplesK": 2560,
+              "variance": 4367940.0,
+              "latencyNs": 182786.0,
+              "cyclesPerByte": 0.432703,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Canada Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 17916.7,
+              "rse": 0.0125241,
+              "windowDuration": "7515.32ms",
+              "fileSizeBytes": 5373214,
+              "windowSamplesK": 1280,
+              "variance": 1642310.0,
+              "latencyNs": 286007.0,
+              "cyclesPerByte": 0.28204,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 15824.6,
+              "rse": 0.0224698,
+              "windowDuration": "8498.79ms",
+              "fileSizeBytes": 5373214,
+              "windowSamplesK": 1280,
+              "variance": 6776560.0,
+              "latencyNs": 323818.0,
+              "cyclesPerByte": 0.320401,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "CitmCatalog Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 10280.9,
+              "rse": 0.0591301,
+              "windowDuration": "5351.32ms",
+              "fileSizeBytes": 500299,
+              "windowSamplesK": 80,
+              "variance": 60242.4,
+              "latencyNs": 46408.5,
+              "cyclesPerByte": 0.491979,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 9838.28,
+              "rse": 0.021139,
+              "windowDuration": "5563.69ms",
+              "fileSizeBytes": 500299,
+              "windowSamplesK": 1280,
+              "variance": 134524.0,
+              "latencyNs": 48496.5,
+              "cyclesPerByte": 0.514779,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "CitmCatalog Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 14988.1,
+              "rse": 0.154665,
+              "windowDuration": "8103.7ms",
+              "fileSizeBytes": 1151920,
+              "windowSamplesK": 30,
+              "variance": 385527.0,
+              "latencyNs": 73295.0,
+              "cyclesPerByte": 0.339914,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 14014.5,
+              "rse": 0.0207252,
+              "windowDuration": "8608.32ms",
+              "fileSizeBytes": 1151920,
+              "windowSamplesK": 2560,
+              "variance": 675659.0,
+              "latencyNs": 78387.1,
+              "cyclesPerByte": 0.363248,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Discord Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 11428.8,
+              "rse": 0.0372605,
+              "windowDuration": "1192.42ms",
+              "fileSizeBytes": 56369,
+              "windowSamplesK": 1280,
+              "variance": 3931.77,
+              "latencyNs": 4703.7,
+              "cyclesPerByte": 0.454384,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 10725.7,
+              "rse": 0.039443,
+              "windowDuration": "1217.74ms",
+              "fileSizeBytes": 56369,
+              "windowSamplesK": 320,
+              "variance": 1250.61,
+              "latencyNs": 5012.06,
+              "cyclesPerByte": 0.484047,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Discord Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 13429.0,
+              "rse": 0.0751029,
+              "windowDuration": "1313.87ms",
+              "fileSizeBytes": 83958,
+              "windowSamplesK": 640,
+              "variance": 12833.1,
+              "latencyNs": 5962.36,
+              "cyclesPerByte": 0.385099,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 12933.7,
+              "rse": 0.0584647,
+              "windowDuration": "1336.99ms",
+              "fileSizeBytes": 83958,
+              "windowSamplesK": 1280,
+              "variance": 16767.9,
+              "latencyNs": 6190.71,
+              "cyclesPerByte": 0.399856,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Double Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 3101.73,
+              "rse": 0.109625,
+              "windowDuration": "763.559ms",
+              "fileSizeBytes": 1811,
+              "windowSamplesK": 320,
+              "variance": 119.234,
+              "latencyNs": 556.819,
+              "cyclesPerByte": 1.77759,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 1334.24,
+              "rse": 0.0481769,
+              "windowDuration": "841.009ms",
+              "fileSizeBytes": 1811,
+              "windowSamplesK": 4890,
+              "variance": 1901.75,
+              "latencyNs": 1294.44,
+              "cyclesPerByte": 3.96838,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Github Events Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 18269.0,
+              "rse": 0.0555218,
+              "windowDuration": "996.698ms",
+              "fileSizeBytes": 53331,
+              "windowSamplesK": 80,
+              "variance": 191.139,
+              "latencyNs": 2783.97,
+              "cyclesPerByte": 0.286264,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 15473.0,
+              "rse": 0.01959,
+              "windowDuration": "1045.8ms",
+              "fileSizeBytes": 53331,
+              "windowSamplesK": 160,
+              "variance": 66.344,
+              "latencyNs": 3287.04,
+              "cyclesPerByte": 0.337135,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Github Events Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 17412.1,
+              "rse": 0.0285903,
+              "windowDuration": "1074.39ms",
+              "fileSizeBytes": 65103,
+              "windowSamplesK": 4890,
+              "variance": 5082.17,
+              "latencyNs": 3565.75,
+              "cyclesPerByte": 0.298299,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 16437.4,
+              "rse": 0.0295099,
+              "windowDuration": "1094.49ms",
+              "fileSizeBytes": 65103,
+              "windowSamplesK": 80,
+              "variance": 99.3948,
+              "latencyNs": 3777.19,
+              "cyclesPerByte": 0.31683,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Google Maps Response Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 10213.9,
+              "rse": 0.0746321,
+              "windowDuration": "820.665ms",
+              "fileSizeBytes": 11812,
+              "windowSamplesK": 320,
+              "variance": 216.802,
+              "latencyNs": 1102.89,
+              "cyclesPerByte": 0.522614,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 9673.62,
+              "rse": 0.0518905,
+              "windowDuration": "825.822ms",
+              "fileSizeBytes": 11812,
+              "windowSamplesK": 2560,
+              "variance": 934.727,
+              "latencyNs": 1164.49,
+              "cyclesPerByte": 0.550349,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Google Maps Response Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 14704.5,
+              "rse": 0.0403669,
+              "windowDuration": "877.698ms",
+              "fileSizeBytes": 25388,
+              "windowSamplesK": 320,
+              "variance": 141.37,
+              "latencyNs": 1646.56,
+              "cyclesPerByte": 0.359089,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 14034.0,
+              "rse": 0.0491033,
+              "windowDuration": "885.897ms",
+              "fileSizeBytes": 25388,
+              "windowSamplesK": 2560,
+              "variance": 1837.2,
+              "latencyNs": 1725.23,
+              "cyclesPerByte": 0.374908,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Instruments Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 11184.9,
+              "rse": 0.0244784,
+              "windowDuration": "1648.57ms",
+              "fileSizeBytes": 108313,
+              "windowSamplesK": 2560,
+              "variance": 13082.8,
+              "latencyNs": 9235.24,
+              "cyclesPerByte": 0.461918,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 10581.8,
+              "rse": 0.0275419,
+              "windowDuration": "1694.94ms",
+              "fileSizeBytes": 108313,
+              "windowSamplesK": 2560,
+              "variance": 18504.0,
+              "latencyNs": 9761.56,
+              "cyclesPerByte": 0.484111,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Instruments Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 13681.0,
+              "rse": 0.0196585,
+              "windowDuration": "2004.76ms",
+              "fileSizeBytes": 183677,
+              "windowSamplesK": 4890,
+              "variance": 30980.3,
+              "latencyNs": 12803.8,
+              "cyclesPerByte": 0.374806,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 12852.5,
+              "rse": 0.0257557,
+              "windowDuration": "2085.16ms",
+              "fileSizeBytes": 183677,
+              "windowSamplesK": 2560,
+              "variance": 31544.3,
+              "latencyNs": 13629.1,
+              "cyclesPerByte": 0.398152,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Int64 Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 2618.28,
+              "rse": 0.231156,
+              "windowDuration": "754.828ms",
+              "fileSizeBytes": 1313,
+              "windowSamplesK": 1280,
+              "variance": 1564.29,
+              "latencyNs": 478.243,
+              "cyclesPerByte": 2.12641,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 1226.74,
+              "rse": 0.0643112,
+              "windowDuration": "810.396ms",
+              "fileSizeBytes": 1313,
+              "windowSamplesK": 640,
+              "variance": 275.791,
+              "latencyNs": 1020.74,
+              "cyclesPerByte": 4.37491,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Marine IK Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7543.23,
+              "rse": 0.0979774,
+              "windowDuration": "6133.46ms",
+              "fileSizeBytes": 1834197,
+              "windowSamplesK": 640,
+              "variance": 33037600.0,
+              "latencyNs": 231893.0,
+              "cyclesPerByte": 0.672635,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 7333.0,
+              "rse": 0.0283739,
+              "windowDuration": "6294.09ms",
+              "fileSizeBytes": 1834197,
+              "windowSamplesK": 1280,
+              "variance": 5863770.0,
+              "latencyNs": 238542.0,
+              "cyclesPerByte": 0.693943,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Marine IK Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 14379.0,
+              "rse": 0.0847033,
+              "windowDuration": "6317.09ms",
+              "fileSizeBytes": 7351818,
+              "windowSamplesK": 320,
+              "variance": 54586000.0,
+              "latencyNs": 487602.0,
+              "cyclesPerByte": 0.35132,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 14271.4,
+              "rse": 0.106828,
+              "windowDuration": "6385.03ms",
+              "fileSizeBytes": 7351818,
+              "windowSamplesK": 80,
+              "variance": 22035100.0,
+              "latencyNs": 491280.0,
+              "cyclesPerByte": 0.357586,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Random Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 13379.2,
+              "rse": 0.144118,
+              "windowDuration": "3981.33ms",
+              "fileSizeBytes": 461466,
+              "windowSamplesK": 30,
+              "variance": 67418.6,
+              "latencyNs": 32893.5,
+              "cyclesPerByte": 0.377983,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 11939.9,
+              "rse": 0.0561206,
+              "windowDuration": "4421.5ms",
+              "fileSizeBytes": 461466,
+              "windowSamplesK": 320,
+              "variance": 136923.0,
+              "latencyNs": 36858.7,
+              "cyclesPerByte": 0.426945,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Random Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 14841.2,
+              "rse": 0.151804,
+              "windowDuration": "5429.15ms",
+              "fileSizeBytes": 728486,
+              "windowSamplesK": 40,
+              "variance": 201991.0,
+              "latencyNs": 46811.6,
+              "cyclesPerByte": 0.345581,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 13642.6,
+              "rse": 0.0218552,
+              "windowDuration": "5832.43ms",
+              "fileSizeBytes": 728486,
+              "windowSamplesK": 2560,
+              "variance": 317104.0,
+              "latencyNs": 50924.4,
+              "cyclesPerByte": 0.373294,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "String Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 2866.53,
+              "rse": 0.274847,
+              "windowDuration": "852.191ms",
+              "fileSizeBytes": 4215,
+              "windowSamplesK": 160,
+              "variance": 2376.75,
+              "latencyNs": 1402.3,
+              "cyclesPerByte": 1.84901,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 2761.24,
+              "rse": 0.0507681,
+              "windowDuration": "858.129ms",
+              "fileSizeBytes": 4215,
+              "windowSamplesK": 320,
+              "variance": 174.791,
+              "latencyNs": 1455.77,
+              "cyclesPerByte": 1.92289,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Twitter Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 16520.9,
+              "rse": 0.095875,
+              "windowDuration": "3491.81ms",
+              "fileSizeBytes": 466906,
+              "windowSamplesK": 80,
+              "variance": 53418.8,
+              "latencyNs": 26952.4,
+              "cyclesPerByte": 0.311981,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 13801.0,
+              "rse": 0.0905209,
+              "windowDuration": "3919.23ms",
+              "fileSizeBytes": 466906,
+              "windowSamplesK": 30,
+              "variance": 25589.4,
+              "latencyNs": 32264.2,
+              "cyclesPerByte": 0.366698,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Twitter Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 16485.1,
+              "rse": 0.0119035,
+              "windowDuration": "4377.24ms",
+              "fileSizeBytes": 631514,
+              "windowSamplesK": 4890,
+              "variance": 92478.7,
+              "latencyNs": 36533.6,
+              "cyclesPerByte": 0.306809,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 15389.2,
+              "rse": 0.0246209,
+              "windowDuration": "4627.92ms",
+              "fileSizeBytes": 631514,
+              "windowSamplesK": 640,
+              "variance": 59418.2,
+              "latencyNs": 39135.1,
+              "cyclesPerByte": 0.328688,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Uint64 Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 2620.32,
+              "rse": 0.0491052,
+              "windowDuration": "748.174ms",
+              "fileSizeBytes": 1213,
+              "windowSamplesK": 1280,
+              "variance": 60.1557,
+              "latencyNs": 441.475,
+              "cyclesPerByte": 2.14016,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 1181.3,
+              "rse": 0.149267,
+              "windowDuration": "803.631ms",
+              "fileSizeBytes": 1213,
+              "windowSamplesK": 640,
+              "variance": 1367.44,
+              "latencyNs": 979.267,
+              "cyclesPerByte": 4.53496,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        }
+      ]
+    },
+    "macos-clang": {
+      "cpu": "Apple M2 Pro (Virtual)-NEON",
+      "os": "macOS-25.6.0",
+      "compiler": "Clang-23.1.6",
+      "harness": {
+        "clearCpuCachesBeforeIterations": true,
+        "measuredIterationCount": 100,
+        "maxIterationCount": 100000,
+        "maxTimeInS": 5.0,
+        "convergenceThreshold": 5.0,
+        "rseThreshold": 10.0,
+        "maxK": 100000,
+        "minK": 30
+      },
+      "wtl": {
+        "Jsonifier (stage-1)": {
+          "wins": 22,
+          "ties": 0,
+          "losses": 3
+        },
+        "simdjson (stage-1)": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 22
+        }
+      },
+      "tests": [
+        {
+          "name": "Apache Builds Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 8732.08,
+              "rse": 0.101035,
+              "windowDuration": "1153.27ms",
+              "fileSizeBytes": 94653,
+              "windowSamplesK": 30,
+              "variance": 3272.67,
+              "latencyNs": 10337.5,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6651.66,
+              "rse": 1.59924,
+              "windowDuration": "1304.73ms",
+              "fileSizeBytes": 94653,
+              "windowSamplesK": 40,
+              "variance": 1884060.0,
+              "latencyNs": 13570.8,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Apache Builds Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 8434.14,
+              "rse": 0.137477,
+              "windowDuration": "1446.72ms",
+              "fileSizeBytes": 124597,
+              "windowSamplesK": 2560,
+              "variance": 960365.0,
+              "latencyNs": 14088.6,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 8343.24,
+              "rse": 0.156631,
+              "windowDuration": "1539.14ms",
+              "fileSizeBytes": 124597,
+              "windowSamplesK": 1280,
+              "variance": 636957.0,
+              "latencyNs": 14242.1,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Bool Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 1242.29,
+              "rse": 0.450396,
+              "windowDuration": "73.5814ms",
+              "fileSizeBytes": 905,
+              "windowSamplesK": 2560,
+              "variance": 25065.6,
+              "latencyNs": 694.743,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 415.017,
+              "rse": 0.493005,
+              "windowDuration": "246.688ms",
+              "fileSizeBytes": 905,
+              "windowSamplesK": 640,
+              "variance": 67274.1,
+              "latencyNs": 2079.61,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Canada Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 6686.37,
+              "rse": 0.359597,
+              "windowDuration": "8277.04ms",
+              "fileSizeBytes": 2251027,
+              "windowSamplesK": 160,
+              "variance": 213271000.0,
+              "latencyNs": 321063.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 5687.96,
+              "rse": 0.362374,
+              "windowDuration": "9594.04ms",
+              "fileSizeBytes": 2251027,
+              "windowSamplesK": 640,
+              "variance": 1197130000.0,
+              "latencyNs": 377420.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Canada Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7146.71,
+              "rse": 0.795315,
+              "windowDuration": "8888.41ms",
+              "fileSizeBytes": 5373214,
+              "windowSamplesK": 40,
+              "variance": 1300750000.0,
+              "latencyNs": 717015.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6017.78,
+              "rse": 0.636945,
+              "windowDuration": "5168.94ms",
+              "fileSizeBytes": 5373214,
+              "windowSamplesK": 320,
+              "variance": 9413470000.0,
+              "latencyNs": 851526.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "CitmCatalog Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 5095.17,
+              "rse": 0.489263,
+              "windowDuration": "9568.59ms",
+              "fileSizeBytes": 500299,
+              "windowSamplesK": 4890,
+              "variance": 1026450000.0,
+              "latencyNs": 93642.1,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 4223.51,
+              "rse": 0.51979,
+              "windowDuration": "5649.74ms",
+              "fileSizeBytes": 500299,
+              "windowSamplesK": 640,
+              "variance": 220673000.0,
+              "latencyNs": 112968.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "CitmCatalog Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 7368.86,
+              "rse": 0.057056,
+              "windowDuration": "7665.83ms",
+              "fileSizeBytes": 1151920,
+              "windowSamplesK": 1280,
+              "variance": 9260970.0,
+              "latencyNs": 149081.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7169.76,
+              "rse": 0.177387,
+              "windowDuration": "8550.12ms",
+              "fileSizeBytes": 1151920,
+              "windowSamplesK": 80,
+              "variance": 5909720.0,
+              "latencyNs": 153221.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Discord Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 6751.55,
+              "rse": 0.0764437,
+              "windowDuration": "806.245ms",
+              "fileSizeBytes": 56369,
+              "windowSamplesK": 4890,
+              "variance": 181162.0,
+              "latencyNs": 7962.27,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 5919.99,
+              "rse": 0.0537011,
+              "windowDuration": "926.523ms",
+              "fileSizeBytes": 56369,
+              "windowSamplesK": 30,
+              "variance": 713.39,
+              "latencyNs": 9080.7,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Discord Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 7566.45,
+              "rse": 0.021358,
+              "windowDuration": "1087.06ms",
+              "fileSizeBytes": 83958,
+              "windowSamplesK": 160,
+              "variance": 817.299,
+              "latencyNs": 10582.1,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7370.37,
+              "rse": 0.0255314,
+              "windowDuration": "1102.48ms",
+              "fileSizeBytes": 83958,
+              "windowSamplesK": 80,
+              "variance": 615.437,
+              "latencyNs": 10863.6,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Double Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 1763.88,
+              "rse": 0.657495,
+              "windowDuration": "100.512ms",
+              "fileSizeBytes": 1811,
+              "windowSamplesK": 320,
+              "variance": 13262.8,
+              "latencyNs": 979.153,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 911.066,
+              "rse": 0.753563,
+              "windowDuration": "193.499ms",
+              "fileSizeBytes": 1811,
+              "windowSamplesK": 2560,
+              "variance": 522416.0,
+              "latencyNs": 1895.7,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Github Events Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 9396.83,
+              "rse": 0.597729,
+              "windowDuration": "551.235ms",
+              "fileSizeBytes": 53331,
+              "windowSamplesK": 320,
+              "variance": 334931.0,
+              "latencyNs": 5412.51,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 8529.87,
+              "rse": 0.0419179,
+              "windowDuration": "616.529ms",
+              "fileSizeBytes": 53331,
+              "windowSamplesK": 40,
+              "variance": 249.881,
+              "latencyNs": 5962.62,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Github Events Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 9284.08,
+              "rse": 0.0548219,
+              "windowDuration": "815.307ms",
+              "fileSizeBytes": 65103,
+              "windowSamplesK": 40,
+              "variance": 537.64,
+              "latencyNs": 6687.48,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 8442.34,
+              "rse": 0.0608643,
+              "windowDuration": "757.816ms",
+              "fileSizeBytes": 65103,
+              "windowSamplesK": 40,
+              "variance": 801.423,
+              "latencyNs": 7354.25,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Google Maps Response Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 6082.71,
+              "rse": 0.049209,
+              "windowDuration": "190.35ms",
+              "fileSizeBytes": 11812,
+              "windowSamplesK": 640,
+              "variance": 531.523,
+              "latencyNs": 1851.94,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 5254.99,
+              "rse": 0.0618653,
+              "windowDuration": "230.874ms",
+              "fileSizeBytes": 11812,
+              "windowSamplesK": 320,
+              "variance": 562.79,
+              "latencyNs": 2143.64,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Google Maps Response Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 8006.34,
+              "rse": 0.0480127,
+              "windowDuration": "315.532ms",
+              "fileSizeBytes": 25388,
+              "windowSamplesK": 320,
+              "variance": 674.609,
+              "latencyNs": 3024.09,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7209.4,
+              "rse": 0.106923,
+              "windowDuration": "343.48ms",
+              "fileSizeBytes": 25388,
+              "windowSamplesK": 40,
+              "variance": 515.779,
+              "latencyNs": 3358.38,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Instruments Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 5881.11,
+              "rse": 0.379503,
+              "windowDuration": "1918.55ms",
+              "fileSizeBytes": 108313,
+              "windowSamplesK": 1280,
+              "variance": 5687000.0,
+              "latencyNs": 17563.9,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 4165.26,
+              "rse": 0.533013,
+              "windowDuration": "2202.66ms",
+              "fileSizeBytes": 108313,
+              "windowSamplesK": 160,
+              "variance": 2795580.0,
+              "latencyNs": 24799.2,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Instruments Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 6557.98,
+              "rse": 0.124366,
+              "windowDuration": "2778.22ms",
+              "fileSizeBytes": 183677,
+              "windowSamplesK": 4890,
+              "variance": 5396140.0,
+              "latencyNs": 26710.7,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6377.75,
+              "rse": 0.340464,
+              "windowDuration": "2787.63ms",
+              "fileSizeBytes": 183677,
+              "windowSamplesK": 1280,
+              "variance": 11192500.0,
+              "latencyNs": 27465.5,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Int64 Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 1736.58,
+              "rse": 0.132062,
+              "windowDuration": "88.4135ms",
+              "fileSizeBytes": 1313,
+              "windowSamplesK": 640,
+              "variance": 580.331,
+              "latencyNs": 721.059,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 883.244,
+              "rse": 0.509764,
+              "windowDuration": "144.364ms",
+              "fileSizeBytes": 1313,
+              "windowSamplesK": 40,
+              "variance": 2089.14,
+              "latencyNs": 1417.7,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Marine IK Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 3841.03,
+              "rse": 1.00999,
+              "windowDuration": "5837.25ms",
+              "fileSizeBytes": 1834197,
+              "windowSamplesK": 30,
+              "variance": 634671000.0,
+              "latencyNs": 455406.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 2882.89,
+              "rse": 0.946928,
+              "windowDuration": "7599.72ms",
+              "fileSizeBytes": 1834197,
+              "windowSamplesK": 80,
+              "variance": 2640950000.0,
+              "latencyNs": 606761.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Marine IK Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7475.58,
+              "rse": 0.0516087,
+              "windowDuration": "6124.57ms",
+              "fileSizeBytes": 7351818,
+              "windowSamplesK": 320,
+              "variance": 74971500.0,
+              "latencyNs": 937886.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 5906.96,
+              "rse": 0.400401,
+              "windowDuration": "7477.46ms",
+              "fileSizeBytes": 7351818,
+              "windowSamplesK": 160,
+              "variance": 3613860000.0,
+              "latencyNs": 1186950.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Random Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7091.99,
+              "rse": 0.121811,
+              "windowDuration": "6406ms",
+              "fileSizeBytes": 461466,
+              "windowSamplesK": 640,
+              "variance": 3656790.0,
+              "latencyNs": 62054.3,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6709.67,
+              "rse": 0.472951,
+              "windowDuration": "6873.93ms",
+              "fileSizeBytes": 461466,
+              "windowSamplesK": 30,
+              "variance": 2886900.0,
+              "latencyNs": 65590.2,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Random Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 6789.86,
+              "rse": 0.169067,
+              "windowDuration": "5693.9ms",
+              "fileSizeBytes": 728486,
+              "windowSamplesK": 160,
+              "variance": 4788030.0,
+              "latencyNs": 102320.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 5802.65,
+              "rse": 0.174891,
+              "windowDuration": "9409.37ms",
+              "fileSizeBytes": 728486,
+              "windowSamplesK": 30,
+              "variance": 1315360.0,
+              "latencyNs": 119728.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "String Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 2277.17,
+              "rse": 0.19305,
+              "windowDuration": "194.189ms",
+              "fileSizeBytes": 4215,
+              "windowSamplesK": 2560,
+              "variance": 29729.3,
+              "latencyNs": 1765.23,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 1471.05,
+              "rse": 0.929862,
+              "windowDuration": "267.314ms",
+              "fileSizeBytes": 4215,
+              "windowSamplesK": 160,
+              "variance": 103300.0,
+              "latencyNs": 2732.57,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Twitter Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 9463.04,
+              "rse": 0.0208587,
+              "windowDuration": "4795.9ms",
+              "fileSizeBytes": 466906,
+              "windowSamplesK": 30,
+              "variance": 2889.98,
+              "latencyNs": 47054.2,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 7714.45,
+              "rse": 0.0801661,
+              "windowDuration": "6035.2ms",
+              "fileSizeBytes": 466906,
+              "windowSamplesK": 4890,
+              "variance": 10469800.0,
+              "latencyNs": 57719.7,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Twitter Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 8789.26,
+              "rse": 0.0808163,
+              "windowDuration": "6941.6ms",
+              "fileSizeBytes": 631514,
+              "windowSamplesK": 1280,
+              "variance": 3925270.0,
+              "latencyNs": 68522.1,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 7773.41,
+              "rse": 0.685933,
+              "windowDuration": "7509.97ms",
+              "fileSizeBytes": 631514,
+              "windowSamplesK": 160,
+              "variance": 45188400.0,
+              "latencyNs": 77476.8,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Uint64 Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 1433.47,
+              "rse": 1.1741,
+              "windowDuration": "92.4039ms",
+              "fileSizeBytes": 1213,
+              "windowSamplesK": 30,
+              "variance": 2693.24,
+              "latencyNs": 807.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 827.12,
+              "rse": 0.249947,
+              "windowDuration": "156.108ms",
+              "fileSizeBytes": 1213,
+              "windowSamplesK": 1280,
+              "variance": 15642.0,
+              "latencyNs": 1398.6,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        }
+      ]
+    },
+    "macos-gcc": {
+      "cpu": "Apple M2 Pro (Virtual)-NEON",
+      "os": "macOS-25.6.0",
+      "compiler": "GCC-16.2.0",
+      "harness": {
+        "clearCpuCachesBeforeIterations": true,
+        "measuredIterationCount": 100,
+        "maxIterationCount": 100000,
+        "maxTimeInS": 5.0,
+        "convergenceThreshold": 5.0,
+        "rseThreshold": 10.0,
+        "maxK": 100000,
+        "minK": 30
+      },
+      "wtl": {
+        "Jsonifier (stage-1)": {
+          "wins": 24,
+          "ties": 0,
+          "losses": 1
+        },
+        "simdjson (stage-1)": {
+          "wins": 1,
+          "ties": 0,
+          "losses": 24
+        }
+      },
+      "tests": [
+        {
+          "name": "Apache Builds Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 9423.64,
+              "rse": 0.103698,
+              "windowDuration": "963.86ms",
+              "fileSizeBytes": 94653,
+              "windowSamplesK": 4890,
+              "variance": 482482.0,
+              "latencyNs": 9578.9,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 7573.02,
+              "rse": 0.0795319,
+              "windowDuration": "1197.08ms",
+              "fileSizeBytes": 94653,
+              "windowSamplesK": 4890,
+              "variance": 439464.0,
+              "latencyNs": 11919.7,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Apache Builds Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 8659.07,
+              "rse": 0.178357,
+              "windowDuration": "1377.31ms",
+              "fileSizeBytes": 124597,
+              "windowSamplesK": 1280,
+              "variance": 766765.0,
+              "latencyNs": 13722.6,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 7943.06,
+              "rse": 0.135747,
+              "windowDuration": "1547.93ms",
+              "fileSizeBytes": 124597,
+              "windowSamplesK": 640,
+              "variance": 263926.0,
+              "latencyNs": 14959.6,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Bool Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 1927.07,
+              "rse": 1.59546,
+              "windowDuration": "47.8551ms",
+              "fileSizeBytes": 905,
+              "windowSamplesK": 4890,
+              "variance": 249679.0,
+              "latencyNs": 447.869,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 766.224,
+              "rse": 0.441787,
+              "windowDuration": "119.122ms",
+              "fileSizeBytes": 905,
+              "windowSamplesK": 4890,
+              "variance": 121093.0,
+              "latencyNs": 1126.4,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Canada Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7620.07,
+              "rse": 0.0520427,
+              "windowDuration": "7097.75ms",
+              "fileSizeBytes": 2251027,
+              "windowSamplesK": 1280,
+              "variance": 27515300.0,
+              "latencyNs": 281723.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6288.98,
+              "rse": 0.20608,
+              "windowDuration": "8840.56ms",
+              "fileSizeBytes": 2251027,
+              "windowSamplesK": 80,
+              "variance": 39588100.0,
+              "latencyNs": 341350.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Canada Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 9075.28,
+              "rse": 0.143638,
+              "windowDuration": "7207.03ms",
+              "fileSizeBytes": 5373214,
+              "windowSamplesK": 160,
+              "variance": 105246000.0,
+              "latencyNs": 564643.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 7961.58,
+              "rse": 0.0527905,
+              "windowDuration": "8263.33ms",
+              "fileSizeBytes": 5373214,
+              "windowSamplesK": 640,
+              "variance": 73885700.0,
+              "latencyNs": 643628.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "CitmCatalog Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 6066.92,
+              "rse": 0.11298,
+              "windowDuration": "8061.09ms",
+              "fileSizeBytes": 500299,
+              "windowSamplesK": 30,
+              "variance": 236834.0,
+              "latencyNs": 78643.2,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 5552.25,
+              "rse": 0.0702054,
+              "windowDuration": "8702.55ms",
+              "fileSizeBytes": 500299,
+              "windowSamplesK": 2560,
+              "variance": 9317550.0,
+              "latencyNs": 85933.1,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "CitmCatalog Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7818.83,
+              "rse": 0.30314,
+              "windowDuration": "7203.77ms",
+              "fileSizeBytes": 1151920,
+              "windowSamplesK": 30,
+              "variance": 5442120.0,
+              "latencyNs": 140501.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6816.25,
+              "rse": 0.0948478,
+              "windowDuration": "8405.59ms",
+              "fileSizeBytes": 1151920,
+              "windowSamplesK": 1280,
+              "variance": 29910100.0,
+              "latencyNs": 161167.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Discord Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7030.45,
+              "rse": 0.361859,
+              "windowDuration": "777.291ms",
+              "fileSizeBytes": 56369,
+              "windowSamplesK": 320,
+              "variance": 244987.0,
+              "latencyNs": 7646.4,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6373.77,
+              "rse": 0.20436,
+              "windowDuration": "872.428ms",
+              "fileSizeBytes": 56369,
+              "windowSamplesK": 1280,
+              "variance": 380267.0,
+              "latencyNs": 8434.2,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Discord Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7520.86,
+              "rse": 0.191585,
+              "windowDuration": "1103.51ms",
+              "fileSizeBytes": 83958,
+              "windowSamplesK": 1280,
+              "variance": 532506.0,
+              "latencyNs": 10646.2,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6871.66,
+              "rse": 0.132935,
+              "windowDuration": "1177.74ms",
+              "fileSizeBytes": 83958,
+              "windowSamplesK": 2560,
+              "variance": 614214.0,
+              "latencyNs": 11652.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Double Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 2048.46,
+              "rse": 0.696335,
+              "windowDuration": "85.1579ms",
+              "fileSizeBytes": 1811,
+              "windowSamplesK": 4890,
+              "variance": 168550.0,
+              "latencyNs": 843.125,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 954.39,
+              "rse": 0.336284,
+              "windowDuration": "185.212ms",
+              "fileSizeBytes": 1811,
+              "windowSamplesK": 4890,
+              "variance": 181096.0,
+              "latencyNs": 1809.64,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Github Events Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 10798.4,
+              "rse": 0.222777,
+              "windowDuration": "476.666ms",
+              "fileSizeBytes": 53331,
+              "windowSamplesK": 2560,
+              "variance": 281853.0,
+              "latencyNs": 4710.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 8142.76,
+              "rse": 0.119755,
+              "windowDuration": "628.43ms",
+              "fileSizeBytes": 53331,
+              "windowSamplesK": 4890,
+              "variance": 273597.0,
+              "latencyNs": 6246.09,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Github Events Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 9262.34,
+              "rse": 0.135802,
+              "windowDuration": "675.18ms",
+              "fileSizeBytes": 65103,
+              "windowSamplesK": 4890,
+              "variance": 405213.0,
+              "latencyNs": 6703.17,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 8302.63,
+              "rse": 0.23589,
+              "windowDuration": "751.275ms",
+              "fileSizeBytes": 65103,
+              "windowSamplesK": 1280,
+              "variance": 398291.0,
+              "latencyNs": 7478.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Google Maps Response Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 6099.63,
+              "rse": 0.630163,
+              "windowDuration": "187.548ms",
+              "fileSizeBytes": 11812,
+              "windowSamplesK": 1280,
+              "variance": 173363.0,
+              "latencyNs": 1846.8,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 5775.64,
+              "rse": 0.671889,
+              "windowDuration": "192.766ms",
+              "fileSizeBytes": 11812,
+              "windowSamplesK": 320,
+              "variance": 54953.2,
+              "latencyNs": 1950.4,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Google Maps Response Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 8154.9,
+              "rse": 0.318073,
+              "windowDuration": "301.362ms",
+              "fileSizeBytes": 25388,
+              "windowSamplesK": 1280,
+              "variance": 114152.0,
+              "latencyNs": 2969.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6625.41,
+              "rse": 0.538834,
+              "windowDuration": "368.11ms",
+              "fileSizeBytes": 25388,
+              "windowSamplesK": 640,
+              "variance": 248155.0,
+              "latencyNs": 3654.4,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Instruments Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 6450.93,
+              "rse": 0.0788869,
+              "windowDuration": "1621.77ms",
+              "fileSizeBytes": 108313,
+              "windowSamplesK": 4890,
+              "variance": 780251.0,
+              "latencyNs": 16012.5,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6140.89,
+              "rse": 0.150855,
+              "windowDuration": "1690.57ms",
+              "fileSizeBytes": 108313,
+              "windowSamplesK": 2560,
+              "variance": 1648380.0,
+              "latencyNs": 16820.9,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Instruments Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7649.99,
+              "rse": 0.169743,
+              "windowDuration": "2339.86ms",
+              "fileSizeBytes": 183677,
+              "windowSamplesK": 2560,
+              "variance": 3867320.0,
+              "latencyNs": 22897.8,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6822.91,
+              "rse": 0.0870698,
+              "windowDuration": "2612.06ms",
+              "fileSizeBytes": 183677,
+              "windowSamplesK": 2560,
+              "variance": 1279220.0,
+              "latencyNs": 25673.5,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Int64 Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 2056.79,
+              "rse": 2.25809,
+              "windowDuration": "63.2082ms",
+              "fileSizeBytes": 1313,
+              "windowSamplesK": 1280,
+              "variance": 241904.0,
+              "latencyNs": 608.8,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 848.143,
+              "rse": 0.503801,
+              "windowDuration": "154.298ms",
+              "fileSizeBytes": 1313,
+              "windowSamplesK": 4890,
+              "variance": 270531.0,
+              "latencyNs": 1476.37,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Marine IK Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 4199.92,
+              "rse": 0.097037,
+              "windowDuration": "5301.09ms",
+              "fileSizeBytes": 1834197,
+              "windowSamplesK": 320,
+              "variance": 52267900.0,
+              "latencyNs": 416490.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 3851.59,
+              "rse": 0.0786599,
+              "windowDuration": "5886.01ms",
+              "fileSizeBytes": 1834197,
+              "windowSamplesK": 320,
+              "variance": 40838400.0,
+              "latencyNs": 454157.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Marine IK Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7811.26,
+              "rse": 0.137353,
+              "windowDuration": "5666.77ms",
+              "fileSizeBytes": 7351818,
+              "windowSamplesK": 40,
+              "variance": 60796900.0,
+              "latencyNs": 897581.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 7400.94,
+              "rse": 0.0920245,
+              "windowDuration": "6027.88ms",
+              "fileSizeBytes": 7351818,
+              "windowSamplesK": 160,
+              "variance": 121602000.0,
+              "latencyNs": 947344.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Random Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 6741.22,
+              "rse": 0.538872,
+              "windowDuration": "5965.2ms",
+              "fileSizeBytes": 461466,
+              "windowSamplesK": 320,
+              "variance": 39602600.0,
+              "latencyNs": 65283.2,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6153.15,
+              "rse": 0.110359,
+              "windowDuration": "7242.9ms",
+              "fileSizeBytes": 461466,
+              "windowSamplesK": 640,
+              "variance": 3987280.0,
+              "latencyNs": 71522.4,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Random Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7823.63,
+              "rse": 0.396098,
+              "windowDuration": "9082.47ms",
+              "fileSizeBytes": 728486,
+              "windowSamplesK": 80,
+              "variance": 9897390.0,
+              "latencyNs": 88800.0,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6937.17,
+              "rse": 0.291576,
+              "windowDuration": "5082.19ms",
+              "fileSizeBytes": 728486,
+              "windowSamplesK": 80,
+              "variance": 6821390.0,
+              "latencyNs": 100147.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "String Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 2696.51,
+              "rse": 0.506976,
+              "windowDuration": "152.407ms",
+              "fileSizeBytes": 4215,
+              "windowSamplesK": 4890,
+              "variance": 279302.0,
+              "latencyNs": 1490.72,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 1606.22,
+              "rse": 0.572434,
+              "windowDuration": "253.631ms",
+              "fileSizeBytes": 4215,
+              "windowSamplesK": 1280,
+              "variance": 262690.0,
+              "latencyNs": 2502.6,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Twitter Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 9673.86,
+              "rse": 0.0939024,
+              "windowDuration": "4650.33ms",
+              "fileSizeBytes": 466906,
+              "windowSamplesK": 30,
+              "variance": 56044.6,
+              "latencyNs": 46028.8,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 7661.06,
+              "rse": 0.0800708,
+              "windowDuration": "5870.92ms",
+              "fileSizeBytes": 466906,
+              "windowSamplesK": 1280,
+              "variance": 2772290.0,
+              "latencyNs": 58122.0,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Twitter Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 8818.57,
+              "rse": 0.174386,
+              "windowDuration": "7051.28ms",
+              "fileSizeBytes": 631514,
+              "windowSamplesK": 160,
+              "variance": 2269400.0,
+              "latencyNs": 68294.4,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 8003.82,
+              "rse": 0.158909,
+              "windowDuration": "8187.46ms",
+              "fileSizeBytes": 631514,
+              "windowSamplesK": 320,
+              "variance": 4575290.0,
+              "latencyNs": 75246.4,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Uint64 Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 2115.74,
+              "rse": 1.33204,
+              "windowDuration": "57.2751ms",
+              "fileSizeBytes": 1213,
+              "windowSamplesK": 4890,
+              "variance": 259380.0,
+              "latencyNs": 546.762,
+              "cyclesPerByte": null,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 795.365,
+              "rse": 0.561867,
+              "windowDuration": "146.834ms",
+              "fileSizeBytes": 1213,
+              "windowSamplesK": 4890,
+              "variance": 326562.0,
+              "latencyNs": 1454.44,
+              "cyclesPerByte": null,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        }
+      ]
+    },
+    "windows-msvc": {
+      "cpu": "Intel(R) Core(TM) i9-14900KF-AVX2",
+      "os": "Windows-10.0.26200",
+      "compiler": "MSVC-19.52.37029.0",
+      "harness": {
+        "clearCpuCachesBeforeIterations": true,
+        "measuredIterationCount": 100,
+        "maxIterationCount": 100000,
+        "maxTimeInS": 5.0,
+        "convergenceThreshold": 2.5,
+        "rseThreshold": 5.0,
+        "maxK": 100000,
+        "minK": 30
+      },
+      "wtl": {
+        "Jsonifier (stage-1)": {
+          "wins": 25,
+          "ties": 0,
+          "losses": 0
+        },
+        "simdjson (stage-1)": {
+          "wins": 0,
+          "ties": 0,
+          "losses": 25
+        }
+      },
+      "tests": [
+        {
+          "name": "Apache Builds Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 15145.7,
+              "rse": 0.131622,
+              "windowDuration": "624.491ms",
+              "fileSizeBytes": 94653,
+              "windowSamplesK": 40,
+              "variance": 2461.54,
+              "latencyNs": 5960.0,
+              "cyclesPerByte": 0.199268,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 11563.0,
+              "rse": 0.0853971,
+              "windowDuration": "812.844ms",
+              "fileSizeBytes": 94653,
+              "windowSamplesK": 30,
+              "variance": 1333.33,
+              "latencyNs": 7806.67,
+              "cyclesPerByte": 0.261599,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Apache Builds Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 14909.0,
+              "rse": 0.201377,
+              "windowDuration": "818.954ms",
+              "fileSizeBytes": 124597,
+              "windowSamplesK": 80,
+              "variance": 20607.6,
+              "latencyNs": 7970.0,
+              "cyclesPerByte": 0.202745,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 12032.9,
+              "rse": 0.58886,
+              "windowDuration": "1017.08ms",
+              "fileSizeBytes": 124597,
+              "windowSamplesK": 40,
+              "variance": 135256.0,
+              "latencyNs": 9875.0,
+              "cyclesPerByte": 0.251412,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Bool Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 1394.87,
+              "rse": 0.500263,
+              "windowDuration": "62.2277ms",
+              "fileSizeBytes": 905,
+              "windowSamplesK": 160,
+              "variance": 1533.02,
+              "latencyNs": 618.75,
+              "cyclesPerByte": 2.12354,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 735.902,
+              "rse": 0.212404,
+              "windowDuration": "122.468ms",
+              "fileSizeBytes": 905,
+              "windowSamplesK": 320,
+              "variance": 1985.8,
+              "latencyNs": 1172.81,
+              "cyclesPerByte": 4.07483,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Canada Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 13811.2,
+              "rse": 0.131905,
+              "windowDuration": "8233.85ms",
+              "fileSizeBytes": 2251027,
+              "windowSamplesK": 2560,
+              "variance": 107612000.0,
+              "latencyNs": 155435.0,
+              "cyclesPerByte": 0.219898,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 9144.03,
+              "rse": 1.02816,
+              "windowDuration": "5845.42ms",
+              "fileSizeBytes": 2251027,
+              "windowSamplesK": 320,
+              "variance": 1864460000.0,
+              "latencyNs": 234770.0,
+              "cyclesPerByte": 0.3322,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Canada Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 16821.8,
+              "rse": 0.246825,
+              "windowDuration": "7879.56ms",
+              "fileSizeBytes": 5373214,
+              "windowSamplesK": 80,
+              "variance": 45226300.0,
+              "latencyNs": 304622.0,
+              "cyclesPerByte": 0.180564,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 12351.6,
+              "rse": 0.0682868,
+              "windowDuration": "5331.17ms",
+              "fileSizeBytes": 5373214,
+              "windowSamplesK": 320,
+              "variance": 25683100.0,
+              "latencyNs": 414870.0,
+              "cyclesPerByte": 0.245937,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "CitmCatalog Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 9476.17,
+              "rse": 0.0449581,
+              "windowDuration": "5115.9ms",
+              "fileSizeBytes": 500299,
+              "windowSamplesK": 1280,
+              "variance": 655872.0,
+              "latencyNs": 50349.7,
+              "cyclesPerByte": 0.320443,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 8519.2,
+              "rse": 0.020625,
+              "windowDuration": "5729.86ms",
+              "fileSizeBytes": 500299,
+              "windowSamplesK": 4890,
+              "variance": 652469.0,
+              "latencyNs": 56005.5,
+              "cyclesPerByte": 0.356466,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "CitmCatalog Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 12989.9,
+              "rse": 0.482896,
+              "windowDuration": "8385.6ms",
+              "fileSizeBytes": 1151920,
+              "windowSamplesK": 4890,
+              "variance": 815546000.0,
+              "latencyNs": 84570.0,
+              "cyclesPerByte": 0.233798,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 11540.2,
+              "rse": 0.0457645,
+              "windowDuration": "5014.3ms",
+              "fileSizeBytes": 1151920,
+              "windowSamplesK": 640,
+              "variance": 1214650.0,
+              "latencyNs": 95193.6,
+              "cyclesPerByte": 0.263239,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Discord Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 10372.9,
+              "rse": 0.16764,
+              "windowDuration": "562.805ms",
+              "fileSizeBytes": 56369,
+              "windowSamplesK": 40,
+              "variance": 3019.23,
+              "latencyNs": 5182.5,
+              "cyclesPerByte": 0.291054,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 9353.23,
+              "rse": 0.139128,
+              "windowDuration": "621.572ms",
+              "fileSizeBytes": 56369,
+              "windowSamplesK": 40,
+              "variance": 2557.69,
+              "latencyNs": 5747.5,
+              "cyclesPerByte": 0.322626,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Discord Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 12299.3,
+              "rse": 0.064665,
+              "windowDuration": "684.407ms",
+              "fileSizeBytes": 83958,
+              "windowSamplesK": 80,
+              "variance": 1417.72,
+              "latencyNs": 6510.0,
+              "cyclesPerByte": 0.245449,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 10697.9,
+              "rse": 0.0513859,
+              "windowDuration": "778.766ms",
+              "fileSizeBytes": 83958,
+              "windowSamplesK": 4890,
+              "variance": 72330.7,
+              "latencyNs": 7484.5,
+              "cyclesPerByte": 0.282571,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Double Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 2631.78,
+              "rse": 0.299041,
+              "windowDuration": "82.3686ms",
+              "fileSizeBytes": 1811,
+              "windowSamplesK": 640,
+              "variance": 2464.79,
+              "latencyNs": 656.25,
+              "cyclesPerByte": 1.12196,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 1079.44,
+              "rse": 0.223786,
+              "windowDuration": "170.247ms",
+              "fileSizeBytes": 1811,
+              "windowSamplesK": 40,
+              "variance": 512.821,
+              "latencyNs": 1600.0,
+              "cyclesPerByte": 2.78719,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Github Events Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 16386.8,
+              "rse": 0.393657,
+              "windowDuration": "325.492ms",
+              "fileSizeBytes": 53331,
+              "windowSamplesK": 160,
+              "variance": 23885.2,
+              "latencyNs": 3103.75,
+              "cyclesPerByte": 0.182794,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 12725.7,
+              "rse": 0.0834028,
+              "windowDuration": "427.987ms",
+              "fileSizeBytes": 53331,
+              "windowSamplesK": 30,
+              "variance": 333.333,
+              "latencyNs": 3996.67,
+              "cyclesPerByte": 0.23593,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Github Events Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 15589.1,
+              "rse": 0.156335,
+              "windowDuration": "406.327ms",
+              "fileSizeBytes": 65103,
+              "windowSamplesK": 1280,
+              "variance": 49623.5,
+              "latencyNs": 3982.73,
+              "cyclesPerByte": 0.192824,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 12578.6,
+              "rse": 1.05351,
+              "windowDuration": "516.568ms",
+              "fileSizeBytes": 65103,
+              "windowSamplesK": 640,
+              "variance": 1730600.0,
+              "latencyNs": 4935.94,
+              "cyclesPerByte": 0.239577,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Google Maps Response Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 9471.19,
+              "rse": 0.197607,
+              "windowDuration": "128.753ms",
+              "fileSizeBytes": 11812,
+              "windowSamplesK": 320,
+              "variance": 1767.63,
+              "latencyNs": 1189.38,
+              "cyclesPerByte": 0.315356,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 8566.39,
+              "rse": 0.305503,
+              "windowDuration": "144.501ms",
+              "fileSizeBytes": 11812,
+              "windowSamplesK": 80,
+              "variance": 1291.14,
+              "latencyNs": 1315.0,
+              "cyclesPerByte": 0.348995,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Google Maps Response Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 13368.1,
+              "rse": 0.12017,
+              "windowDuration": "183.103ms",
+              "fileSizeBytes": 25388,
+              "windowSamplesK": 4890,
+              "variance": 23164.3,
+              "latencyNs": 1811.17,
+              "cyclesPerByte": 0.224117,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 11659.0,
+              "rse": 0.378204,
+              "windowDuration": "224.267ms",
+              "fileSizeBytes": 25388,
+              "windowSamplesK": 30,
+              "variance": 1850.57,
+              "latencyNs": 2076.67,
+              "cyclesPerByte": 0.258002,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Instruments Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 9867.61,
+              "rse": 0.12463,
+              "windowDuration": "1075.37ms",
+              "fileSizeBytes": 108313,
+              "windowSamplesK": 320,
+              "variance": 54466.7,
+              "latencyNs": 10468.1,
+              "cyclesPerByte": 0.30672,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 8893.09,
+              "rse": 0.0414409,
+              "windowDuration": "1190.28ms",
+              "fileSizeBytes": 108313,
+              "windowSamplesK": 4890,
+              "variance": 113298.0,
+              "latencyNs": 11615.2,
+              "cyclesPerByte": 0.340543,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Instruments Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 12798.4,
+              "rse": 0.0676871,
+              "windowDuration": "1475.67ms",
+              "fileSizeBytes": 183677,
+              "windowSamplesK": 30,
+              "variance": 2574.71,
+              "latencyNs": 13686.7,
+              "cyclesPerByte": 0.236661,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 10868.2,
+              "rse": 0.481562,
+              "windowDuration": "1691.48ms",
+              "fileSizeBytes": 183677,
+              "windowSamplesK": 40,
+              "variance": 240968.0,
+              "latencyNs": 16117.5,
+              "cyclesPerByte": 0.278957,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Int64 Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 1797.38,
+              "rse": 0.478469,
+              "windowDuration": "74.4774ms",
+              "fileSizeBytes": 1313,
+              "windowSamplesK": 30,
+              "variance": 333.333,
+              "latencyNs": 696.667,
+              "cyclesPerByte": 1.65522,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 859.401,
+              "rse": 0.559606,
+              "windowDuration": "150.633ms",
+              "fileSizeBytes": 1313,
+              "windowSamplesK": 640,
+              "variance": 42548.3,
+              "latencyNs": 1457.03,
+              "cyclesPerByte": 3.47302,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Marine IK Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 7483.22,
+              "rse": 0.309083,
+              "windowDuration": "6312.93ms",
+              "fileSizeBytes": 1834197,
+              "windowSamplesK": 30,
+              "variance": 15659800.0,
+              "latencyNs": 233753.0,
+              "cyclesPerByte": 0.405946,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 6103.81,
+              "rse": 1.60342,
+              "windowDuration": "7281.25ms",
+              "fileSizeBytes": 1834197,
+              "windowSamplesK": 160,
+              "variance": 3378330000.0,
+              "latencyNs": 286579.0,
+              "cyclesPerByte": 0.497687,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Marine IK Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 13404.6,
+              "rse": 0.196488,
+              "windowDuration": "6853.16ms",
+              "fileSizeBytes": 7351818,
+              "windowSamplesK": 160,
+              "variance": 168994000.0,
+              "latencyNs": 523046.0,
+              "cyclesPerByte": 0.226613,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 10597.2,
+              "rse": 0.481926,
+              "windowDuration": "8320.05ms",
+              "fileSizeBytes": 7351818,
+              "windowSamplesK": 640,
+              "variance": 6506460000.0,
+              "latencyNs": 661610.0,
+              "cyclesPerByte": 0.286643,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Random Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 11904.4,
+              "rse": 0.046875,
+              "windowDuration": "3750.11ms",
+              "fileSizeBytes": 461466,
+              "windowSamplesK": 4890,
+              "variance": 1468440.0,
+              "latencyNs": 36968.5,
+              "cyclesPerByte": 0.254977,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 10100.1,
+              "rse": 0.0855619,
+              "windowDuration": "4455.66ms",
+              "fileSizeBytes": 461466,
+              "windowSamplesK": 640,
+              "variance": 889540.0,
+              "latencyNs": 43572.5,
+              "cyclesPerByte": 0.300615,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Random Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 13834.2,
+              "rse": 0.1387,
+              "windowDuration": "5245.69ms",
+              "fileSizeBytes": 728486,
+              "windowSamplesK": 80,
+              "variance": 388125.0,
+              "latencyNs": 50218.8,
+              "cyclesPerByte": 0.219458,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 11158.9,
+              "rse": 0.452344,
+              "windowDuration": "6162.8ms",
+              "fileSizeBytes": 728486,
+              "windowSamplesK": 4890,
+              "variance": 387834000.0,
+              "latencyNs": 62258.7,
+              "cyclesPerByte": 0.272169,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "String Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 3379.09,
+              "rse": 0.101246,
+              "windowDuration": "124.917ms",
+              "fileSizeBytes": 4215,
+              "windowSamplesK": 4890,
+              "variance": 7093.51,
+              "latencyNs": 1189.59,
+              "cyclesPerByte": 0.883483,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 1540.55,
+              "rse": 0.182624,
+              "windowDuration": "267.186ms",
+              "fileSizeBytes": 4215,
+              "windowSamplesK": 4890,
+              "variance": 111037.0,
+              "latencyNs": 2609.28,
+              "cyclesPerByte": 1.958,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Twitter Test (Minified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 14743.0,
+              "rse": 0.891785,
+              "windowDuration": "3108.5ms",
+              "fileSizeBytes": 466906,
+              "windowSamplesK": 40,
+              "variance": 2901790.0,
+              "latencyNs": 30202.5,
+              "cyclesPerByte": 0.205811,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 11715.8,
+              "rse": 0.0688195,
+              "windowDuration": "3906.43ms",
+              "fileSizeBytes": 466906,
+              "windowSamplesK": 320,
+              "variance": 218922.0,
+              "latencyNs": 38006.6,
+              "cyclesPerByte": 0.259127,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Twitter Test (Prettified)",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 15118.1,
+              "rse": 0.097135,
+              "windowDuration": "4164.5ms",
+              "fileSizeBytes": 631514,
+              "windowSamplesK": 160,
+              "variance": 239575.0,
+              "latencyNs": 39836.9,
+              "cyclesPerByte": 0.200847,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 12498.2,
+              "rse": 0.0767236,
+              "windowDuration": "4890.66ms",
+              "fileSizeBytes": 631514,
+              "windowSamplesK": 320,
+              "variance": 437398.0,
+              "latencyNs": 48187.5,
+              "cyclesPerByte": 0.242959,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        },
+        {
+          "name": "Uint64 Test",
+          "params": {
+            "operation": "read"
+          },
+          "rows": [
+            {
+              "lib": "Jsonifier (stage-1)",
+              "mbps": 1646.61,
+              "rse": 0.128915,
+              "windowDuration": "73.8853ms",
+              "fileSizeBytes": 1213,
+              "windowSamplesK": 2560,
+              "variance": 2099.84,
+              "latencyNs": 702.539,
+              "cyclesPerByte": 1.79781,
+              "verdict": "win",
+              "converged": true
+            },
+            {
+              "lib": "simdjson (stage-1)",
+              "mbps": 772.976,
+              "rse": 0.187313,
+              "windowDuration": "155.231ms",
+              "fileSizeBytes": 1213,
+              "windowSamplesK": 1280,
+              "variance": 10058.5,
+              "latencyNs": 1496.56,
+              "cyclesPerByte": 3.87374,
+              "verdict": "loss",
+              "converged": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
