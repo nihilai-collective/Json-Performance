@@ -1,0 +1,11 @@
+# Github Events Small Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Core(TM) i9-14900KF-AVX2
+#**OS:** Linux-7.0.0-44-generic
+#**Compiler:** GCC-16.2.1
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,2594.75,0.250479,798.166ms,2158,40,157.874,793.15,0.153162,2.08441,6.91659,1.27016,0.000463392,6.95088e-05,0,Win,true
+simdjson (reflection),2226.34,0.321184,813.651ms,2158,40,352.605,924.4,0.0757822,2.41152,8.00927,1.29935,0.00139018,9.26784e-05,1.15848e-05,Loss,true
+Jsonifier (two-stage),2112.82,0.367636,817.003ms,2158,1280,16414.4,974.069,0.168627,2.53313,8.84013,1.40964,0.00046846,6.91468e-05,1.12228e-05,Loss,true
+simdjson (ondemand),1988.29,0.187385,825.312ms,2158,80,300.956,1035.08,0.028975,2.73715,8.55514,1.34384,0.00124537,8.10936e-05,5.7924e-06,Tie,true
+Glaze,1984.41,0.159735,820.577ms,2158,320,878.188,1037.1,0.0641404,2.6952,9.70436,1.89666,0.000818177,0.000146258,6.66126e-05,Tie,true

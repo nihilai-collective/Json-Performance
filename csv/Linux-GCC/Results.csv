@@ -1,0 +1,18 @@
+# Json-Performance: Jsonifier (Fused vs Two-Stage) vs Glaze vs simdjson Stage Results
+#CPU: Intel(R) Core(TM) i9-14900KF-AVX2
+#OS: Linux-7.0.0-44-generic
+#Compiler: GCC-16.2.1
+
+# Json-Performance: Jsonifier (Fused vs Two-Stage) vs Glaze vs simdjson Stage Config
+
+ClearCpuCachesBeforeIterations,MeasuredIterationCount,MaxIterationCount,IncludeNonConvergedResults,ConvergenceThreshold (%),MaxTimeInS,RseThreshold (%),MaxK,MinK
+true,100,100000,true,2.5,5,5,100000,30
+
+Library,Wins,Ties,Losses
+Jsonifier,193,2,14
+Jsonifier (two-stage),15,3,78
+simdjson (ondemand),0,7,103
+simdjson (reflection),0,6,198
+Glaze,0,6,203
+Jsonifier (combined),209,0,0
+simdjson (combined),0,5,203

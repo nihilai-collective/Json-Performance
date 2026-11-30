@@ -1,0 +1,11 @@
+# Canada Test (Prettified) Read Test Results 
+#**CPU:** Apple M2 Pro (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,1257.73,1.02972,6615.77ms,5373214,80,1.40806e+11,4.07424e+06,1.42297,Win,true
+simdjson (reflection),1135.18,0.751003,6211.3ms,5373214,30,3.44778e+10,4.51407e+06,7.90338,Loss,false
+simdjson (ondemand),1070.07,1.15353,7004.13ms,5373214,30,9.15414e+10,4.78873e+06,0.550255,Loss,true
+Jsonifier (two-stage),1026.07,0.884169,7616.4ms,5373214,30,5.84931e+10,4.99409e+06,1.97049,Tie,true
+Glaze,1014.05,1.39062,7273.04ms,5373214,30,1.48146e+11,5.05331e+06,0.135276,Tie,true

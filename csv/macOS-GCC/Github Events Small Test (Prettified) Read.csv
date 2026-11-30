@@ -1,0 +1,11 @@
+# Github Events Small Test (Prettified) Read Test Results 
+#**CPU:** Apple M2 Pro (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,1651.18,1.97146,135.421ms,2158,320,193216,1246.4,0.764331,Tie,true
+Glaze,1544.14,2.87559,148.022ms,2158,160,235020,1332.8,0.603865,Tie,true
+Jsonifier (two-stage),1316.63,0.692618,154.357ms,2158,2560,300055,1563.1,1.61878,Loss,true
+simdjson (ondemand),1255.51,1.73716,163.892ms,2158,320,259473,1639.2,5.05097,Tie,false
+simdjson (reflection),1211.18,2.98737,171.567ms,2158,80,206138,1699.2,1.33588,Tie,true

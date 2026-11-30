@@ -1,0 +1,11 @@
+# Google Maps Response Test (Prettified) Read Test Results 
+#**CPU:** Apple M2 Pro (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,2567.43,0.665244,1065.89ms,25388,160,629712,9430.4,2.64716,Win,true
+Jsonifier (two-stage),2114.21,0.757719,1256.44ms,25388,320,2.40951e+06,11452,2.52622,Loss,true
+simdjson (reflection),1695.8,0.800296,1309.03ms,25388,320,4.17794e+06,14277.6,0.117529,Loss,true
+Glaze,1610.73,0.296577,1558.21ms,25388,640,1.27193e+06,15031.6,0.457121,Loss,true
+simdjson (ondemand),1339.63,0.567407,1944.61ms,25388,160,1.68267e+06,18073.6,0.493305,Loss,true
