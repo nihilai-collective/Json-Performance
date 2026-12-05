@@ -1,0 +1,11 @@
+
+----
+### Double Test Read Results [(Here is the data we used for this test)](https://github.com/nihilai-collective/Jsonifier-Data/blob/c37ef2097d0e19366051fe1a466e4f4dc337359b/corpus-files/Double%20Test.json):
+
+<p align="left"><a href="./graphs/macOS-Clang/Double%20Test%20Read_Results.png" target="_blank"><img src="./graphs/macOS-Clang/Double%20Test%20Read_Results.png?raw=true" 
+alt="" width="1200"/></a></p>
+
+| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
+| Jsonifier (generic) | 521.37 | 0.215979 | 365.91ms | 1811 | 40 | 2047.52 | 3312.62 | 0.171103 | 1(Win) | true |
+| simdjson (ondemand) | 272.219 | 0.342914 | 634.447ms | 1811 | 2560 | 1.21174e+06 | 6344.54 | 0.545243 | 2(Loss) | true |
