@@ -1,0 +1,10 @@
+# Uint64 Test Read Test Results 
+#**CPU:** Apple M2 Pro (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,1092.15,1.57584,104.927ms,1213,320,89151.6,1059.2,0.301205,Win,true
+Glaze,693.197,2.34396,154.833ms,1213,160,244809,1668.8,0.477099,Tie,true
+simdjson (reflection),682.724,0.85035,180.751ms,1213,1280,265728,1694.4,0.617577,Tie,true
+simdjson (ondemand),287.82,0.351781,441.932ms,1213,160,31984.9,4019.2,0.0795545,Loss,true

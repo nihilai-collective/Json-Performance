@@ -1,0 +1,11 @@
+# Instruments Small Test (Minified) Read Test Results 
+#**CPU:** Apple M2 Pro (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,2684.29,0.822977,169.583ms,4669,1280,238547,1658.8,0.432173,Win,true
+Jsonifier (two-stage),1852.82,0.421232,244.777ms,4669,2560,262339,2403.2,0.0916285,Loss,true
+Glaze,1354.06,0.652581,327.096ms,4669,640,294726,3288.4,0.0364786,Tie,true
+simdjson (reflection),1345.23,0.444834,335.332ms,4669,1280,277499,3310,0.31519,Tie,true
+simdjson (ondemand),1142.07,0.203443,397.018ms,4669,2560,161060,3898.8,0.0102606,Loss,true

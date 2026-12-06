@@ -1,0 +1,11 @@
+# Marine IK Reverse Small Test (Prettified) Read Test Results 
+#**CPU:** Apple M2 Pro (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier (two-stage),1854.36,0.187594,949.564ms,18245,1280,396597,9383.2,0.00852515,Win,true
+simdjson (reflection),1817.36,0.0976852,989.677ms,18245,4890,427731,9574.19,0.43479,Loss,true
+Jsonifier,1748.72,0.257856,1004.74ms,18245,640,421288,9950,0.036194,Loss,true
+simdjson (ondemand),1388.63,0.160197,1268.42ms,18245,1280,515745,12530.2,0.421197,Loss,true
+Glaze,1317.17,0.141554,1367.47ms,18245,1280,447571,13210,0.154667,Loss,true

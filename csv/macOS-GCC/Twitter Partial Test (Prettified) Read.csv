@@ -1,0 +1,11 @@
+# Twitter Partial Test (Prettified) Read Test Results 
+#**CPU:** Apple M2 Pro (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier (two-stage),5638.87,0.179454,5841.35ms,631514,160,5.87771e+06,106805,0.0974688,Tie,true
+Jsonifier,5633.98,0.0953063,5557.5ms,631514,640,6.64293e+06,106898,0.308872,Tie,true
+simdjson (reflection),4820.85,0.184657,6616.65ms,631514,80,4.25735e+06,124928,0.138511,Loss,true
+simdjson (ondemand),4653.8,0.0753473,6665.55ms,631514,2560,2.43403e+07,129412,0.298853,Loss,true
+Glaze,2769.04,0.342133,5312.36ms,631514,320,1.77194e+08,217498,0.542148,Loss,true

@@ -1,0 +1,12 @@
+
+----
+### Bool Test Read (Reused) Results [(Here is the data we used for this test)](https://github.com/nihilai-collective/Jsonifier-Data/blob/c37ef2097d0e19366051fe1a466e4f4dc337359b/corpus-files/Bool%20Test.json):
+
+<p align="left"><a href="./graphs/macOS-Clang/Bool%20Test%20Read%20%28Reused%29_Results.png" target="_blank"><img src="./graphs/macOS-Clang/Bool%20Test%20Read%20%28Reused%29_Results.png?raw=true" 
+alt="" width="1200"/></a></p>
+
+| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Position | Converged |
+| ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | -------- | --------- |
+| Glaze | 1357.12 | 0.0612269 | 66.87ms | 905 | 4890 | 741.397 | 635.959 | 0.131387 | 1(Win) | true |
+| Jsonifier | 876.78 | 0.211673 | 95.6594ms | 905 | 160 | 694.649 | 984.369 | 0.0489131 | 2(Loss) | true |
+| simdjson (ondemand) | 310.144 | 0.0767662 | 283.972ms | 905 | 160 | 730.183 | 2782.82 | 0.0363707 | 3(Loss) | true |

@@ -1,0 +1,11 @@
+# Marine IK Small Test (Minified) Read Test Results 
+#**CPU:** Apple M2 Pro (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,714.844,0.147762,624.44ms,4604,2560,210870,6142.2,0.300467,Win,true
+Jsonifier (two-stage),595.225,0.118709,746.014ms,4604,4890,374961,7376.57,0.0519034,Loss,true
+simdjson (reflection),530.877,0.101071,837.375ms,4604,4890,341702,8270.68,0.267884,Loss,true
+Glaze,424.109,0.281775,1008.42ms,4604,2560,2.17851e+06,10352.8,0.170292,Loss,true
+simdjson (ondemand),383.603,0.195715,1160.18ms,4604,640,321170,11446,0.00349479,Loss,true
