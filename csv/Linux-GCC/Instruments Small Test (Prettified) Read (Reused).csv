@@ -1,0 +1,11 @@
+# Instruments Small Test (Prettified) Read (Reused) Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1020-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,3676.82,0.0727202,214.623ms,7932,80,179.069,2057.36,0.120761,0.664854,Win,true
+Jsonifier (two-stage),3614.08,0.0994753,214.343ms,7932,40,173.404,2093.07,0.0258857,0.676699,Loss,true
+simdjson (reflection),2682.25,0.0901285,289.362ms,7932,40,258.435,2820.22,0.128701,0.91452,Loss,true
+Glaze,2358.99,0.0602708,328.763ms,7932,80,298.825,3206.69,0.222295,1.04159,Loss,true
+simdjson (ondemand),1848.82,0.239295,411.36ms,7932,1280,122702,4091.54,0.518041,1.33041,Loss,true
