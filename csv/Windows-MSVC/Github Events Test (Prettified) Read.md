@@ -1,0 +1,11 @@
+
+----
+### Github Events Test (Prettified) Read Results [(Here is the data we used for this test)](https://github.com/nihilai-collective/Jsonifier-Data/blob/c37ef2097d0e19366051fe1a466e4f4dc337359b/corpus-files/Github%20Events%20Test%20%28Prettified%29.json):
+
+<p align="left"><a href="./graphs/Windows-MSVC/Github%20Events%20Test%20%28Prettified%29%20Read_Results.png" target="_blank"><img src="./graphs/Windows-MSVC/Github%20Events%20Test%20%28Prettified%29%20Read_Results.png?raw=true" 
+alt="" width="1200"/></a></p>
+
+| Library | Throughput (MB/s) | RSE (%) | Window Duration | File Size (Bytes) | Window Samples (k) | Variance | Latency / Run (ns) | Mean Convergence (%) | Cycles/Byte | Position | Converged |
+| ------- | ----------- | ------- | --------- | --------------- | -------------------- | ---------- | ---- | ---------------- | ----------- | -------- | --------- |
+| Jsonifier (generic) | 992.725 | 0.492733 | 6519.91ms | 65103 | 640 | 6.07782e+07 | 62542 | 1.38048 | 2.49265 | 1(Win) | true |
+| simdjson (ondemand) | 774.117 | 0.528347 | 8130.1ms | 65103 | 80 | 1.43654e+07 | 80203.8 | 0.616277 | 3.19694 | 2(Loss) | true |

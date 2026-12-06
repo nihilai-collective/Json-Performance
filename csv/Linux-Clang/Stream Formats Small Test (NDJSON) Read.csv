@@ -1,0 +1,8 @@
+# Stream Formats Small Test (NDJSON) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1020-azure
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier (generic),3615.51,0.0663959,6324.83ms,16002592,40,3.14185e+08,4.22106e+06,0.0268419,0.684771,Win,true
+simdjson (ondemand),3456.38,0.114912,6561.69ms,16002592,40,1.02973e+09,4.41538e+06,1.51957,0.716295,Loss,true
