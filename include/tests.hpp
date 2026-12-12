@@ -52,15 +52,18 @@ namespace tests {
 			gated_benchmark<test_name, variant::library_name, parse_test_struct>::impl(parser, json_data_in);
 			static constexpr benchmarksuite::string_literal reused_test_name{ test_name + reused_suffix };
 			struct reused_parse_test_struct {
-				inline static void before(jsonifier::jsonifier_core<>&, const std::vector<std::string>&, std::vector<test_data_type>& test_datas) {
-					clear_value(test_datas);
-				}
-
-				inline static size_t impl(jsonifier::jsonifier_core<>& parser_new, const std::vector<std::string>& json_data_in, std::vector<test_data_type>& test_datas) {
-					return parse_test_struct::parse(parser_new, json_data_in, test_datas);
+				inline static size_t impl(jsonifier::jsonifier_core<>& parser_new, const std::vector<std::string>& json_data_in, pod_reused_array<test_data_type>& test_datas) {
+					size_t new_size{};
+					for (size_t x = 0; x < json_data_in.size(); ++x) {
+						parser_new.parseJson<jsonifier::parse_options{ .partialRead = variant::two_stage, .minified = minified }>(test_datas[x], json_data_in[x]);
+						benchmarksuite::do_not_optimize_away(test_datas[x]);
+						new_size += json_data_in[x].size();
+					}
+					return new_size;
 				}
 			};
-			std::vector<test_data_type> reused_datas;
+			check_pod_reused_capacity(json_data_in.size());
+			pod_reused_array<test_data_type> reused_datas{};
 			gated_benchmark<reused_test_name, variant::library_name, reused_parse_test_struct>::impl(parser, json_data_in, reused_datas);
 			if (auto& value = parser.getError(); value.hasError()) {
 				std::cout << "Jsonifier Error: " << value << std::endl;
@@ -354,15 +357,20 @@ namespace tests {
 			gated_benchmark<test_name, glaze_library_name, parse_test_struct>::impl(json_data_in);
 			static constexpr benchmarksuite::string_literal reused_test_name{ test_name + reused_suffix };
 			struct reused_parse_test_struct {
-				inline static void before(std::vector<std::string>&, std::vector<test_data_type>& test_datas) {
-					clear_value(test_datas);
-				}
-
-				inline static size_t impl(std::vector<std::string>& json_data_in, std::vector<test_data_type>& test_datas) {
-					return parse_test_struct::parse(json_data_in, test_datas);
+				inline static size_t impl(std::vector<std::string>& json_data_in, pod_reused_array<test_data_type>& test_datas) {
+					size_t new_size{};
+					for (size_t x = 0; x < json_data_in.size(); ++x) {
+						if (auto error = glz::read<read_opts>(test_datas[x], json_data_in[x]); error) {
+							std::cout << "Glaze Error: " << glz::format_error(error, json_data_in[x]) << std::endl;
+						}
+						benchmarksuite::do_not_optimize_away(test_datas[x]);
+						new_size += json_data_in[x].size();
+					}
+					return new_size;
 				}
 			};
-			std::vector<test_data_type> reused_datas;
+			check_pod_reused_capacity(json_data_in.size());
+			pod_reused_array<test_data_type> reused_datas{};
 			gated_benchmark<reused_test_name, glaze_library_name, reused_parse_test_struct>::impl(json_data_in, reused_datas);
 			std::vector<test_data_type> test_datas;
 			parse_test_struct::parse(json_data_in, test_datas);
@@ -645,15 +653,18 @@ namespace tests {
 			gated_benchmark<test_name, simdjson_library_name, parse_test_struct>::impl(parser, json_data_in);
 			static constexpr benchmarksuite::string_literal reused_test_name{ test_name + reused_suffix };
 			struct reused_parse_test_struct {
-				inline static void before(simdjson::ondemand::parser&, std::vector<std::string>&, std::vector<test_data_type>& test_datas) {
-					clear_value(test_datas);
-				}
-
-				inline static size_t impl(simdjson::ondemand::parser& parser_new, std::vector<std::string>& json_data_in, std::vector<test_data_type>& test_datas) {
-					return parse_test_struct::parse(parser_new, json_data_in, test_datas);
+				inline static size_t impl(simdjson::ondemand::parser& parser_new, std::vector<std::string>& json_data_in, pod_reused_array<test_data_type>& test_datas) {
+					size_t new_size{};
+					for (size_t x = 0; x < json_data_in.size(); ++x) {
+						get_value(parser_new.iterate(json_data_in[x].data(), json_data_in[x].size(), json_data_in[x].capacity()), test_datas[x]);
+						benchmarksuite::do_not_optimize_away(test_datas[x]);
+						new_size += json_data_in[x].size();
+					}
+					return new_size;
 				}
 			};
-			std::vector<test_data_type> reused_datas;
+			check_pod_reused_capacity(json_data_in.size());
+			pod_reused_array<test_data_type> reused_datas{};
 			gated_benchmark<reused_test_name, simdjson_library_name, reused_parse_test_struct>::impl(parser, json_data_in, reused_datas);
 			std::vector<test_data_type> test_datas;
 			parse_test_struct::parse(parser, json_data_in, test_datas);
@@ -837,15 +848,18 @@ namespace tests {
 			gated_benchmark<test_name, simdjson_reflection_library_name, parse_test_struct>::impl(parser, json_data_in);
 			static constexpr benchmarksuite::string_literal reused_test_name{ test_name + reused_suffix };
 			struct reused_parse_test_struct {
-				inline static void before(simdjson::ondemand::parser&, std::vector<std::string>&, std::vector<test_data_type>& test_datas) {
-					clear_value(test_datas);
-				}
-
-				inline static size_t impl(simdjson::ondemand::parser& parser_new, std::vector<std::string>& json_data_in, std::vector<test_data_type>& test_datas) {
-					return parse_test_struct::parse(parser_new, json_data_in, test_datas);
+				inline static size_t impl(simdjson::ondemand::parser& parser_new, std::vector<std::string>& json_data_in, pod_reused_array<test_data_type>& test_datas) {
+					size_t new_size{};
+					for (size_t x = 0; x < json_data_in.size(); ++x) {
+						simdjson_from_parse(parser_new, json_data_in[x], test_datas[x]);
+						benchmarksuite::do_not_optimize_away(test_datas[x]);
+						new_size += json_data_in[x].size();
+					}
+					return new_size;
 				}
 			};
-			std::vector<test_data_type> reused_datas;
+			check_pod_reused_capacity(json_data_in.size());
+			pod_reused_array<test_data_type> reused_datas{};
 			gated_benchmark<reused_test_name, simdjson_reflection_library_name, reused_parse_test_struct>::impl(parser, json_data_in, reused_datas);
 			std::vector<test_data_type> test_datas;
 			parse_test_struct::parse(parser, json_data_in, test_datas);

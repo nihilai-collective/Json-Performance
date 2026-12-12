@@ -47,6 +47,17 @@ namespace tests {
 	inline constexpr benchmarksuite::string_literal stage_name{ "Json-Performance: Jsonifier (Fused vs Two-Stage) vs Glaze vs simdjson (AVX512)" };
 	inline constexpr benchmarksuite::string_literal reused_suffix{ " (Reused)" };
 
+	inline constexpr uint64_t pod_reused_capacity{ 200 };
+
+	template<typename value_type> using pod_reused_array = std::array<value_type, pod_reused_capacity>;
+
+	inline void check_pod_reused_capacity(uint64_t document_count) {
+		if (document_count > pod_reused_capacity) {
+			std::cout << "Pod corpus holds " << document_count << " documents, more than pod_reused_capacity (" << pod_reused_capacity << ")." << std::endl;
+			std::exit(EXIT_FAILURE);
+		}
+	}
+
 	enum class test_flags : uint8_t {
 		none	   = 0,
 		minified   = 1 << 0,
