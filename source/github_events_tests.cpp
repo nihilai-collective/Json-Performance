@@ -10,11 +10,11 @@
 namespace tests {
 
 	test_suite_view github_events_tests() {
-		return test_registry<json_tests<"Github Events Test", github_events_message, test_flags::prettified | test_flags::read | test_flags::fresh>>::view();
+		return test_registry<json_tests<"Github Events Test", github_events_message>>::view();
 	}
 
 	test_suite_view github_events_small_tests() {
-		return test_registry<json_tests<"Github Events Small Test", github_events_message, test_flags::prettified | test_flags::read | test_flags::fresh>>::view();
+		return test_registry<json_tests<"Github Events Small Test", github_events_message>>::view();
 	}
 
 }
