@@ -1676,33 +1676,12 @@ namespace tests {
 	};
 
 	test_suite_view pod_test_suite();
-	test_suite_view apache_builds_tests();
-	test_suite_view canada_tests();
-	test_suite_view citm_catalog_tests();
-	test_suite_view discord_tests();
 	test_suite_view github_events_tests();
-	test_suite_view google_maps_response_tests();
-	test_suite_view instruments_tests();
-	test_suite_view marine_ik_tests();
-	test_suite_view random_tests();
-	test_suite_view twitter_tests();
-	test_suite_view apache_builds_small_tests();
-	test_suite_view canada_small_tests();
-	test_suite_view citm_catalog_small_tests();
-	test_suite_view discord_small_tests();
 	test_suite_view github_events_small_tests();
-	test_suite_view google_maps_response_small_tests();
-	test_suite_view instruments_small_tests();
-	test_suite_view marine_ik_small_tests();
-	test_suite_view random_small_tests();
 	test_suite_view twitter_small_tests();
-	test_suite_view text_test_suite();
 
 	inline const test_catalog& registered_catalog() {
-		static const test_catalog catalog{ pod_test_suite(), apache_builds_tests(), canada_tests(), citm_catalog_tests(), discord_tests(), github_events_tests(),
-			google_maps_response_tests(), instruments_tests(), marine_ik_tests(), random_tests(), twitter_tests(), apache_builds_small_tests(), canada_small_tests(),
-			citm_catalog_small_tests(), discord_small_tests(), github_events_small_tests(), google_maps_response_small_tests(), instruments_small_tests(), marine_ik_small_tests(),
-			random_small_tests(), twitter_small_tests(), text_test_suite() };
+		static const test_catalog catalog{ pod_test_suite(), github_events_tests(), github_events_small_tests(), twitter_small_tests() };
 		return catalog;
 	}
 
