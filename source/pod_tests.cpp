@@ -10,7 +10,8 @@
 namespace tests {
 
 	test_suite_view pod_test_suite() {
-		return test_registry<pod_tests<"Bool Test", bool, test_flags::read | test_flags::reused>>::view();
+		return test_registry<pod_tests<"Bool Test", bool>, pod_tests<"Double Test", double>, pod_tests<"Int64 Test", int64_t>, pod_tests<"String Test", std::string>,
+			pod_tests<"Uint64 Test", uint64_t>>::view();
 	}
 
 }
