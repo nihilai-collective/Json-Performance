@@ -8,11 +8,14 @@ Here's a few benchmarks on a few common operating system/compiler platforms. Alt
 
 ### The Branches
 - [Serialization + Fused Single-Pass vs Two-Stage Parsing vs simdjson vs Glaze](https://github.com/nihilai-collective/Json-Performance/)
-- [Serialization + Fused Single-Pass vs Two-Stage Parsing vs simdjson vs Glaze (AVX512)](https://github.com/nihilai-collective/Json-Performance/tree/benchmarking-avx512-main)
+- [Serialization + Fused Single-Pass vs Two-Stage Parsing vs simdjson vs Glaze (AVX512, AMD)](https://github.com/nihilai-collective/Json-Performance/tree/benchmarking-avx512-amd-main)
+- [Serialization + Fused Single-Pass vs Two-Stage Parsing vs simdjson vs Glaze (AVX512, Intel)](https://github.com/nihilai-collective/Json-Performance/tree/benchmarking-avx512-intel-main)
 - [Generic Parsing: Generic (Schema-Free) Parsing vs simdjson On Demand](https://github.com/nihilai-collective/Json-Performance/tree/generic-parsing-main)
-- [Generic Parsing: Generic (Schema-Free) Parsing vs simdjson On Demand (AVX512)](https://github.com/nihilai-collective/Json-Performance/tree/generic-parsing-avx512-main)
+- [Generic Parsing: Generic (Schema-Free) Parsing vs simdjson On Demand (AVX512, AMD)](https://github.com/nihilai-collective/Json-Performance/tree/generic-parsing-avx512-amd-main)
+- [Generic Parsing: Generic (Schema-Free) Parsing vs simdjson On Demand (AVX512, Intel)](https://github.com/nihilai-collective/Json-Performance/tree/generic-parsing-avx512-intel-main)
 - [Stage-1 Parsing](https://github.com/nihilai-collective/Json-Performance/tree/stage-1-parsing-main)
-- [Stage-1 Parsing (AVX512)](https://github.com/nihilai-collective/Json-Performance/tree/stage-1-parsing-avx512-main)
+- [Stage-1 Parsing (AVX512, AMD)](https://github.com/nihilai-collective/Json-Performance/tree/stage-1-parsing-avx512-amd-main)
+- [Stage-1 Parsing (AVX512, Intel)](https://github.com/nihilai-collective/Json-Performance/tree/stage-1-parsing-avx512-intel-main)
 - [Correctness Validation](https://github.com/nihilai-collective/Json-Performance/tree/correctness-validation-main)
 - [Correctness Validation (AVX512)](https://github.com/nihilai-collective/Json-Performance/tree/correctness-validation-avx512-main)
 
