@@ -1,0 +1,13 @@
+# Json-Performance: Generic Parsing & Streaming vs simdjson On Demand (AVX512, AMD) Stage Results
+#CPU: AMD EPYC 9V45 96-Core Processor-AVX512
+#OS: Linux-7.0.0-1024-azure
+#Compiler: GCC-16.0.1
+
+# Json-Performance: Generic Parsing & Streaming vs simdjson On Demand (AVX512, AMD) Stage Config
+
+ClearCpuCachesBeforeIterations,MeasuredIterationCount,MaxIterationCount,IncludeNonConvergedResults,ConvergenceThreshold (%),MaxTimeInS,RseThreshold (%),MaxK,MinK
+true,100,100000,true,2.5,5,5,100000,30
+
+Library,Wins,Ties,Losses
+Jsonifier (generic),402,5,17
+simdjson (ondemand),17,5,402
