@@ -1,0 +1,110 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Nihilai Collective Corp
+# https://github.com/nihilai-collective/json-performance
+# .github/workflows/Benchmark.yml
+
+name: Benchmark
+on:
+  push:
+    branches: [ "generic-parsing-newer" ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - compiler: clang
+            name: "macOS Clang"
+          - compiler: gcc
+            name: "macOS GCC"
+
+    runs-on: macos-latest
+    name: Build on ${{ matrix.name }}
+    env:
+      TEMP_BRANCH: temp-generic-parsing-macos-${{ matrix.compiler }}-${{ github.run_id }}
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v6
+
+      - name: Setup Clang (macOS)
+        if: matrix.compiler == 'clang'
+        run: |
+          brew install llvm
+          echo "CXX_BIN=$(brew --prefix llvm)/bin/clang++" >> $GITHUB_ENV
+          echo "C_BIN=$(brew --prefix llvm)/bin/clang" >> $GITHUB_ENV
+
+      - name: Setup GCC (macOS)
+        if: matrix.compiler == 'gcc'
+        run: |
+          brew install gcc
+          GCC_VERSION=$(brew list --versions gcc | awk '{print $2}' | cut -d. -f1)
+          echo "CXX_BIN=g++-$GCC_VERSION" >> $GITHUB_ENV
+          echo "C_BIN=gcc-$GCC_VERSION" >> $GITHUB_ENV
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.x'
+
+      - name: Install Python Dependencies
+        run: pip install seaborn pandas matplotlib
+
+      - name: Configure CMake
+        run: cmake -S . -B ./Build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=${{ env.CXX_BIN }} -DCMAKE_C_COMPILER=${{ env.C_BIN }} -DJP_CI_RUN=TRUE
+
+      - name: Build
+        run: cmake --build ./Build --config=Release -v
+
+      - name: Install
+        run: sudo cmake --install ./Build --config=Release
+
+      - name: Run the Benchmarks
+        working-directory: ./install/bin
+        run: sudo -E env "PATH=$PATH" ./Json-Performance
+
+      - name: Commit and Push to Temp Branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sudo git config --global user.email "40668522+RealTimeChris@users.noreply.github.com"
+          sudo git config --global user.name "RealTimeChris"
+          sudo git checkout -b "$TEMP_BRANCH"
+          sudo git add .
+          sudo git commit -m "Updates - ${{ matrix.name }}"
+          sudo git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$TEMP_BRANCH"
+
+  merge-branches:
+    runs-on: ubuntu-latest
+    name: Merge Temp Branches
+    needs: build
+    env:
+      CLANG_BRANCH: temp-generic-parsing-macos-clang-${{ github.run_id }}
+      GCC_BRANCH: temp-generic-parsing-macos-gcc-${{ github.run_id }}
+      RESULT_BRANCH: generic-parsing-${{ github.run_id }}-${{ github.run_attempt }}
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v6
+
+      - name: Merge Temp Branches
+        run: |
+          git config --global user.email "40668522+RealTimeChris@users.noreply.github.com"
+          git config --global user.name "RealTimeChris"
+          for branch in "$CLANG_BRANCH" "$GCC_BRANCH"; do
+            git fetch origin "+refs/heads/$branch:refs/remotes/origin/$branch"
+            git merge --no-ff --no-edit "origin/$branch"
+          done
+          git checkout --orphan "$RESULT_BRANCH"
+          git add .
+          git commit -m "First commit."
+          git push -f origin "$RESULT_BRANCH"
+
+      - name: Delete Temp Branches
+        run: git push origin --delete "$CLANG_BRANCH" "$GCC_BRANCH"
