@@ -1,0 +1,10 @@
+# Twitter Test (Prettified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,2521.43,0.105542,6154.61ms,631514,320,2.03363e+07,238856,0.2428,0.981714,Win,true
+Jsonifier (two-stage),2412.98,0.158292,6260.28ms,631514,160,2.49744e+07,249591,0.304164,1.02583,Loss,true
+simdjson (ondemand),2321.38,0.182318,6645.33ms,631514,160,3.57975e+07,259439,0.141432,1.06636,Loss,true
+Glaze,1916.99,0.152539,8062.86ms,631514,80,1.8373e+07,314170,0.23615,1.29132,Loss,true

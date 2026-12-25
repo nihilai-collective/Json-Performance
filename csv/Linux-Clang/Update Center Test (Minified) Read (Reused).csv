@@ -1,0 +1,10 @@
+# Update Center Test (Minified) Read (Reused) Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,1785.32,0.106306,5237.54ms,532959,320,2.93104e+07,284693,0.864307,1.38658,Win,true
+Jsonifier (two-stage),1412.49,0.0555277,6146.55ms,532959,640,2.55516e+07,359840,0.133558,1.75263,Loss,true
+simdjson (ondemand),1322.8,0.144627,6495.48ms,532959,40,1.23526e+07,384237,0.00558652,1.87148,Loss,true
+Glaze,1157.32,0.280468,7254.22ms,532959,80,1.21378e+08,439179,0.140096,2.13906,Loss,true

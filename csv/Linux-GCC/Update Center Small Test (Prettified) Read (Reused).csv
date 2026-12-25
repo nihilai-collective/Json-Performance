@@ -1,0 +1,11 @@
+# Update Center Small Test (Prettified) Read (Reused) Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,5056.18,0.0752501,114.617ms,5312,160,90.9503,1001.92,0.083659,0.47671,Win,true
+simdjson (reflection),3685.37,0.46571,156.273ms,5312,1280,52456.2,1374.6,0.139108,0.65903,Loss,true
+Jsonifier (two-stage),3513.06,0.193681,160.637ms,5312,160,1248.07,1442.03,0.0649705,0.691672,Loss,true
+simdjson (ondemand),3368.36,0.378568,164.945ms,5312,2560,82986.3,1503.97,1.25136,0.721641,Loss,true
+Glaze,2749.55,0.0314828,194.556ms,5312,160,53.8346,1842.46,0.0749117,0.887066,Loss,true

@@ -1,0 +1,11 @@
+# Google Maps Response Small Test (Minified) Read (Reused) Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,2569.43,0.10122,180.3ms,4390,80,217.61,1629.4,0.201399,0.947437,Win,true
+Jsonifier (two-stage),2092.93,0.665121,218.71ms,4390,640,113292,2000.37,0.0380544,1.16738,Loss,true
+Glaze,1843.52,0.248584,243.864ms,4390,320,10198.3,2271,0.27897,1.3266,Loss,true
+simdjson (reflection),1540.49,0.167039,286.017ms,4390,4890,100776,2717.72,0.230494,1.59035,Loss,true
+simdjson (ondemand),1433.66,0.135697,309.958ms,4390,30,471.082,2920.23,0.119997,1.71081,Loss,true

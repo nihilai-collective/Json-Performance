@@ -1,0 +1,11 @@
+# Discord Small Test (Prettified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,2514.66,0.0506159,257.2ms,6701,160,264.736,2541.32,0.168996,0.973732,Win,true
+Jsonifier (two-stage),2243.31,0.288169,290.947ms,6701,1280,86259.1,2848.73,0.0436682,1.09321,Loss,true
+simdjson (reflection),2194.61,0.0736068,300.515ms,6701,80,367.528,2911.94,0.488257,1.1184,Loss,true
+Glaze,1825.97,0.14726,355.676ms,6701,4890,129888,3499.82,0.360966,1.34495,Loss,true
+simdjson (ondemand),1795.61,0.278133,360.81ms,6701,1280,125420,3558.99,0.0365625,1.36817,Loss,true

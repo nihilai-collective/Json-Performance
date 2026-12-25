@@ -1,0 +1,10 @@
+# Google Maps Response Test (Prettified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,3545.3,0.0994771,678.395ms,25388,4890,225687,6829.29,0.265098,0.695588,Win,true
+Jsonifier (two-stage),3417.81,0.0374184,722.955ms,25388,30,210.792,7084.03,0.373115,0.721481,Loss,true
+simdjson (ondemand),2699.29,0.122508,905.002ms,25388,4890,590463,8969.72,0.0562284,0.914579,Loss,true
+Glaze,2410.13,0.0348434,1001.57ms,25388,40,490.092,10045.9,0.117985,1.02444,Loss,true
