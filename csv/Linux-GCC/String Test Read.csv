@@ -1,0 +1,10 @@
+# String Test Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,1805,0.26311,225.507ms,4215,30,1030,2227,0.0763942,1.35377,Win,true
+simdjson (reflection),1100.95,0.0614312,370.063ms,4215,80,402.467,3651.16,0.246762,2.23189,Loss,true
+Glaze,1065.68,0.26082,372.908ms,4215,1280,123889,3771.99,0.0572769,2.306,Loss,true
+simdjson (ondemand),760.365,0.183173,533.191ms,4215,80,7501.74,5286.59,0.0101662,3.23917,Loss,true
