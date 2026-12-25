@@ -1,0 +1,13 @@
+# Json-Performance: Stage-1 Parsing (AVX512, Intel) Stage Results
+#CPU: INTEL(R) XEON(R) PLATINUM 8573C-AVX512
+#OS: Windows-10.0.26100
+#Compiler: MSVC-19.52.37032.0
+
+# Json-Performance: Stage-1 Parsing (AVX512, Intel) Stage Config
+
+ClearCpuCachesBeforeIterations,MeasuredIterationCount,MaxIterationCount,IncludeNonConvergedResults,ConvergenceThreshold (%),MaxTimeInS,RseThreshold (%),MaxK,MinK
+true,100,100000,true,2.5,5,5,100000,30
+
+Library,Wins,Ties,Losses
+Jsonifier (stage-1),28,1,0
+simdjson (stage-1),0,1,28

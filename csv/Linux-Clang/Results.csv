@@ -1,0 +1,13 @@
+# Json-Performance: Stage-1 Parsing (AVX512, Intel) Stage Results
+#CPU: Intel(R) Xeon(R) 6975P-C-AVX512
+#OS: Linux-7.0.0-1021-aws
+#Compiler: Clang-24.0.0
+
+# Json-Performance: Stage-1 Parsing (AVX512, Intel) Stage Config
+
+ClearCpuCachesBeforeIterations,MeasuredIterationCount,MaxIterationCount,IncludeNonConvergedResults,ConvergenceThreshold (%),MaxTimeInS,RseThreshold (%),MaxK,MinK
+true,100,100000,true,2.5,5,5,100000,30
+
+Library,Wins,Ties,Losses
+Jsonifier (stage-1),27,0,2
+simdjson (stage-1),2,0,27
