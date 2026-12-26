@@ -1,0 +1,11 @@
+# Apache Builds Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,1431.15,0.113444,5643.45ms,94653,1280,6.55347e+06,63074,0.24911,2.56977,11.4665,2.31534,0.0079292,0,0,Win,true
+Jsonifier (two-stage),1302.47,0.233608,5808.73ms,94653,640,1.67762e+07,69305.6,0.00105061,2.82519,13.6224,2.75992,0.00973503,0,0,Loss,true
+Glaze,1159.07,0.401073,6055.05ms,94653,80,7.80529e+06,77880.1,0.0397724,3.17712,15.3292,3.13077,0.013901,0,0,Loss,true
+simdjson (ondemand),1096.99,0.136563,6171.82ms,94653,640,8.08179e+06,82287.1,0.195172,3.36,13.5835,2.82906,0.011107,0,0,Loss,true
+simdjson (reflection),1057.7,0.341811,6215.95ms,94653,80,6.80773e+06,85343.5,0.139213,3.47332,13.1851,2.57682,0.0083987,0,0,Loss,true

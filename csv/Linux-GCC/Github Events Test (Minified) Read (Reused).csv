@@ -1,0 +1,11 @@
+# Github Events Test (Minified) Read (Reused) Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,2004.6,0.262342,9738.8ms,53331,640,2.83544e+06,25371.9,0.0829422,1.84596,5.8649,1.10551,0.00443474,0,0,Win,true
+Jsonifier (two-stage),1736.44,0.179689,9931.28ms,53331,1280,3.54561e+06,29290,0.104331,2.12935,7.20656,1.29473,0.00349171,0,0,Loss,true
+simdjson (reflection),1463.2,0.29697,5117.76ms,53331,640,6.81956e+06,34759.7,0.00783117,2.51988,7.95568,1.40036,0.00979748,0,0,Loss,true
+simdjson (ondemand),1429.7,0.280353,5118.7ms,53331,320,3.18296e+06,35574.2,0.00617585,2.58937,7.17265,1.42735,0.0113888,0,0,Loss,true
+Glaze,1417.71,0.321235,5156.48ms,53331,320,4.2499e+06,35875,0.0263345,2.59148,9.44515,1.78871,0.0147675,0,0,Loss,true

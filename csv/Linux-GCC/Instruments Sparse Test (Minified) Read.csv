@@ -1,0 +1,11 @@
+# Instruments Sparse Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier (two-stage),5019.29,0.283718,9145.46ms,108313,640,2.18188e+06,20579.7,0.295885,0.736234,3.71413,0.52076,0.00138232,0,0,Win,true
+simdjson (reflection),4590.25,0.237456,9239.17ms,108313,640,1.8274e+06,22503.2,0.290055,0.80816,3.80076,0.619529,0.00141922,0,0,Loss,true
+simdjson (ondemand),4273.01,0.126234,9330.39ms,108313,2560,2.38387e+06,24173.9,0.486223,0.866099,3.97901,0.670317,0.00212838,0,0,Loss,true
+Jsonifier,3431.06,0.14852,9655.88ms,108313,2560,5.11819e+06,30106,0.011213,1.07428,3.45999,0.87791,0.00119926,0,0,Loss,true
+Glaze,2769.35,0.147423,5012.77ms,108313,1280,3.87032e+06,37299.4,0.164305,1.32723,7.53954,1.3151,0.00105825,0,0,Loss,true

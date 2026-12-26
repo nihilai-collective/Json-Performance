@@ -1,0 +1,11 @@
+# Discord Test (Minified) Read (Reused) Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,2571.77,0.395228,9446.11ms,56369,320,2.18405e+06,20903,0.0196631,1.43154,6.24902,1.27017,0.00154795,0,0,Win,true
+Glaze,2093.38,0.189187,9720.08ms,56369,1280,3.02117e+06,25679.8,0.138557,1.75074,9.17272,1.81204,0.00203086,0,0,Tie,true
+Jsonifier (two-stage),2089.05,0.172575,9727.03ms,56369,1280,2.52435e+06,25733.1,0.00457238,1.76248,8.07041,1.61351,0.00174446,0,0,Tie,true
+simdjson (reflection),1481.83,0.289677,5125.39ms,56369,30,331309,36277.9,0.112247,2.51646,10.7072,1.93679,0.00352854,0,0,Loss,true
+simdjson (ondemand),1361.28,0.270695,5196.08ms,56369,320,3.65676e+06,39490.5,0.142663,2.7076,10.7647,2.13885,0.00840527,0,0,Loss,true

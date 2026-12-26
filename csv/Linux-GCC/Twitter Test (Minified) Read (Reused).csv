@@ -1,0 +1,11 @@
+# Twitter Test (Minified) Read (Reused) Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,2108.4,0.118331,5198.07ms,466906,640,3.99696e+07,211191,0.0913507,1.74275,5.25575,0.936815,0.00708351,0,0,Win,true
+Jsonifier (two-stage),1934.25,0.222273,5521.44ms,466906,160,4.18916e+07,230206,0.0803227,1.90055,6.5144,1.10104,0.00454035,0,0,Loss,true
+Glaze,1668.33,0.221456,5943.93ms,466906,160,5.58969e+07,266899,0.239088,2.19877,8.75317,1.55049,0.010035,0,0,Loss,true
+simdjson (ondemand),1527.21,0.182319,6333.65ms,466906,160,4.5211e+07,291562,0.504261,2.40721,7.63423,1.56952,0.00685372,0,0,Loss,true
+simdjson (reflection),1496.22,0.124589,6430.79ms,466906,640,8.79836e+07,297600,0.079742,2.44834,7.80462,1.21296,0.007605,0,0,Loss,true

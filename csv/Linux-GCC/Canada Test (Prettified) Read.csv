@@ -1,0 +1,11 @@
+# Canada Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,1685.97,0.0446729,9979.12ms,5373214,160,2.94969e+08,3.03937e+06,0.123873,2.16801,12.245,2.34814,0.00330977,0,0,Win,true
+Jsonifier (two-stage),1626.26,0.0395662,10293.9ms,5373214,160,2.48688e+08,3.15096e+06,0.0720605,2.24628,11.8294,2.21501,0.00352719,0,0,Loss,true
+simdjson (ondemand),1457.26,0.0508962,5542.28ms,5373214,80,2.56245e+08,3.51639e+06,0.05677,2.50425,12.3367,2.23591,0.00528221,0,0,Loss,true
+simdjson (reflection),1361.09,0.226478,5893.68ms,5373214,80,5.81615e+09,3.76485e+06,0.289253,2.68215,12.3573,2.2184,0.00366196,0,0,Loss,true
+Glaze,1235.64,0.0846069,6487.55ms,5373214,30,3.69333e+08,4.14708e+06,0.0465637,2.95218,16.0291,2.95881,0.00484822,0,0,Loss,true

@@ -1,0 +1,11 @@
+# Google Maps Response Sparse Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier (two-stage),2608.42,0.27977,8347.71ms,11812,2560,373710,4318.63,0.489027,1.45549,6.59956,1.20886,0.00393548,0,0,Win,true
+simdjson (reflection),2428.49,0.204388,8344.57ms,11812,40,3595.37,4638.6,0.0940491,1.56987,6.63689,1.15256,0.00273239,0,0,Loss,true
+simdjson (ondemand),2037.45,0.153637,8421.08ms,11812,80,5772.32,5528.86,0.437364,1.86218,8.11937,1.5519,0.00395255,0,0,Loss,true
+Glaze,1950.11,0.251577,8425.17ms,11812,2560,540641,5776.48,0.167493,1.93172,9.51025,1.63817,0.00313267,0,0,Loss,true
+Jsonifier,1922.14,0.288522,8450.52ms,11812,2560,731943,5860.56,0.726196,1.9548,5.79733,1.03217,0.00382192,0,0,Loss,true

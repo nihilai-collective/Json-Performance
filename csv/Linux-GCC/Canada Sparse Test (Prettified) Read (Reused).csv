@@ -1,0 +1,11 @@
+# Canada Sparse Test (Prettified) Read (Reused) Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,20617.4,0.299807,5331.96ms,5373214,160,8.88386e+07,248542,0.186543,0.177745,0.515958,0.0625676,2.08441e-06,0,0,Win,true
+Glaze,13054.6,0.421317,7063.9ms,5373214,40,1.09401e+08,392529,0.127742,0.279457,0.922283,0.109449,1.59588e-06,0,0,Loss,true
+Jsonifier (two-stage),9705.66,0.104704,8901.37ms,5373214,320,9.77898e+07,527970,0.0584741,0.376654,1.27567,0.0624093,2.42522e-06,0,0,Loss,true
+simdjson (ondemand),8728.55,0.191141,9670.81ms,5373214,80,1.00736e+08,587073,0.0807871,0.418678,1.57591,0.186998,2.72416e-06,0,0,Tie,true
+simdjson (reflection),8714.65,0.086927,9669.62ms,5373214,640,1.67208e+08,588009,0.0518069,0.419081,1.57589,0.186989,2.24261e-06,0,0,Tie,true

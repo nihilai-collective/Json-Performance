@@ -1,0 +1,11 @@
+# Instruments Test (Minified) Read (Reused) Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,2370.76,0.115273,5218.28ms,108313,1280,3.2289e+06,43570.6,0.340779,1.55733,6.78179,1.36026,0.00209975,0,0,Win,true
+Jsonifier (two-stage),2226.55,0.11831,5338.86ms,108313,1280,3.8561e+06,46392.6,0.106966,1.6575,7.61942,1.58377,0.00192292,0,0,Loss,true
+Glaze,1855.07,0.229464,5526.3ms,108313,320,5.22422e+06,55682.7,0.131158,1.98685,9.4695,1.7698,0.00257835,0,0,Loss,true
+simdjson (reflection),1467.33,0.154943,5913.67ms,108313,640,7.61432e+06,70397,0.0987635,2.50428,11.1325,1.72485,0.00173572,0,0,Loss,true
+simdjson (ondemand),1412.96,0.141482,5984.34ms,108313,640,6.84679e+06,73105.9,0.0897857,2.60355,11.3222,2.14449,0.00266821,0,0,Loss,true

@@ -1,0 +1,11 @@
+# Apache Builds Sparse Test (Minified) Read (Reused) Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier (two-stage),2796.52,0.309913,5033.73ms,94653,320,3.20231e+06,32278.8,0.520416,1.32251,6.7115,1.27536,0.00369197,0,0,Win,true
+Jsonifier,2315.89,0.358602,5197.98ms,94653,640,1.25037e+07,38977.7,0.00576418,1.59007,5.39094,0.993157,0.00285584,0,0,Loss,true
+simdjson (reflection),2280.25,0.179902,5229.06ms,94653,640,3.24607e+06,39587,0.260988,1.62118,6.67282,1.15816,0.0043106,0,0,Loss,true
+Glaze,2154.88,0.544556,5282.43ms,94653,80,4.16292e+06,41890.1,0.0145939,1.71489,8.73012,1.59023,0.00600351,0,0,Loss,true
+simdjson (ondemand),2082.02,0.344732,5316.04ms,94653,160,3.57422e+06,43356,0.139347,1.77687,6.95979,1.34107,0.00633835,0,0,Loss,true
