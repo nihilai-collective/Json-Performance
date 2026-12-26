@@ -1,0 +1,10 @@
+# Github Events Sparse Test (Prettified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier (two-stage),11479.7,0.0813886,552.684ms,65103,30,581.289,5408.43,0.539437,0.214579,Win,true
+Jsonifier,10953.1,0.135213,571.044ms,65103,30,1762.33,5668.47,0.105372,0.224975,Loss,true
+simdjson (ondemand),8818.1,0.613594,734.136ms,65103,160,298631,7040.87,0.0206871,0.279698,Loss,true
+Glaze,6896.04,0.112767,892.193ms,65103,4890,504051,9003.3,0.252718,0.357934,Loss,true

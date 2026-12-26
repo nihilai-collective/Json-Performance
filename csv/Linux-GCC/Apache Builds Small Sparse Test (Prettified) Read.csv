@@ -1,0 +1,11 @@
+# Apache Builds Small Sparse Test (Prettified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier (two-stage),4572.72,0.0472704,73.3905ms,3370,320,35.3215,702.837,0.0248929,0.520406,Win,true
+simdjson (reflection),4172.1,0.129796,80.8389ms,3370,320,319.908,770.328,0.19394,0.572727,Loss,true
+simdjson (ondemand),3851.18,0.128472,86.8311ms,3370,160,183.912,834.519,0.208517,0.621825,Loss,true
+Jsonifier,3610.65,0.112753,91.808ms,3370,80,80.5821,890.112,0.0547384,0.66378,Loss,true
+Glaze,2838.74,0.158654,115.426ms,3370,40,129.054,1132.15,0.00736117,0.851128,Loss,true

@@ -1,0 +1,11 @@
+# Google Maps Response Sparse Test (Minified) Read (Reused) Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier (two-stage),3671.71,0.0595092,321.24ms,11812,30,100,3068,0.0325839,0.668337,Win,true
+simdjson (reflection),3186.33,0.0452317,371.893ms,11812,40,102.285,3535.35,0.0946675,0.771163,Loss,true
+simdjson (ondemand),2762.61,0.0442622,421.469ms,11812,40,130.297,4077.6,0.0375897,0.890084,Loss,true
+Jsonifier,2490.01,0.182901,459.307ms,11812,2560,175273,4524,0.0471998,0.988231,Loss,true
+Glaze,2297.65,0.0593708,500.165ms,11812,40,338.91,4902.75,0.318868,1.0719,Loss,true

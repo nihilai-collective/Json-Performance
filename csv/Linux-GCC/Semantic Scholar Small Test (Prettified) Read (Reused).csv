@@ -1,0 +1,11 @@
+# Semantic Scholar Small Test (Prettified) Read (Reused) Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,3812.49,0.122769,126.219ms,4321,80,140.87,1080.88,0.299781,0.632527,Win,true
+Jsonifier (two-stage),3216.13,0.175242,142.998ms,4321,30,151.252,1281.3,0.0520576,0.754509,Tie,true
+simdjson (ondemand),3203.81,0.327181,148.179ms,4321,40,708.384,1286.22,0.384375,0.757076,Tie,true
+simdjson (reflection),3169.27,0.309338,144.565ms,4321,4890,79108.8,1300.24,0.0952476,0.764919,Loss,true
+Glaze,2282.67,0.235165,193.387ms,4321,2560,46139,1805.27,0.715904,1.06844,Loss,true

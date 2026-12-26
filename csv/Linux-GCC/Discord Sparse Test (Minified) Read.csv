@@ -1,0 +1,11 @@
+# Discord Sparse Test (Minified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier (two-stage),2727.44,0.324207,1992.76ms,56369,160,653334,19710,0.274423,0.906446,Win,true
+simdjson (reflection),2468.24,0.0731795,2196.82ms,56369,4890,1.2422e+06,21779.7,0.0756829,1.00181,Loss,true
+simdjson (ondemand),2365.53,0.0965204,2290.64ms,56369,2560,1.23169e+06,22725.4,0.191203,1.04537,Loss,true
+Jsonifier,1613.96,0.128631,3330.82ms,56369,2560,4.69928e+06,33308,0.270909,1.53272,Loss,true
+Glaze,1193.02,0.131179,4592.15ms,56369,640,2.23611e+06,45060,0.0448076,2.07401,Loss,true

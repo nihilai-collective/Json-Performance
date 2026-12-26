@@ -1,0 +1,11 @@
+# Canada Test (Minified) Read (Reused) Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,1173.56,0.0709729,6937.61ms,2251027,160,2.69687e+08,1.82927e+06,0.056259,2.10961,Win,true
+Jsonifier (two-stage),1094.39,0.0764052,7389.44ms,2251027,80,1.79702e+08,1.96159e+06,0.473461,2.2622,Loss,true
+simdjson (ondemand),937.815,0.129765,8599.36ms,2251027,40,3.52939e+08,2.28909e+06,0.424751,2.63993,Loss,true
+Glaze,887.02,0.20428,8642.44ms,2251027,30,7.33279e+08,2.42018e+06,0.0305518,2.7911,Loss,true
+simdjson (reflection),818.899,0.103162,9414.29ms,2251027,30,2.19412e+08,2.6215e+06,0.175608,3.0233,Loss,true

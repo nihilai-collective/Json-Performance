@@ -1,0 +1,11 @@
+# Semantic Scholar Small Sparse Test (Prettified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier (two-stage),8925.64,0.0694377,49.3691ms,4321,320,32.8875,461.684,0.0710208,0.26143,Win,true
+simdjson (ondemand),8074.12,0.104218,55.3789ms,4321,160,45.2673,510.375,0.075867,0.291385,Loss,true
+simdjson (reflection),6966.74,0.0601471,61.6195ms,4321,160,20.2516,591.5,0.252951,0.338563,Loss,true
+Jsonifier,5069.29,0.105403,84.6778ms,4321,30,22.0241,812.9,0.0409886,0.472522,Loss,true
+Glaze,3666.9,0.0288781,114.982ms,4321,320,33.7021,1123.79,0.035859,0.659172,Loss,true

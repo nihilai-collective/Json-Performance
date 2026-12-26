@@ -1,0 +1,11 @@
+# Marine IK Test (Minified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,802.604,0.185535,6753.91ms,1834197,30,4.90523e+08,2.17944e+06,0.384085,3.08464,Win,true
+Jsonifier (two-stage),727.081,0.114685,7566.05ms,1834197,160,1.21804e+09,2.40582e+06,1.81437,3.40503,Loss,true
+simdjson (reflection),645.834,0.117227,8644.38ms,1834197,80,8.06485e+08,2.70848e+06,0.76465,3.83342,Loss,true
+Glaze,618.41,0.0880776,8875.91ms,1834197,160,9.93094e+08,2.82859e+06,0.748984,4.00341,Loss,true
+simdjson (ondemand),575.433,0.148103,9477.41ms,1834197,160,3.243e+09,3.03984e+06,1.44443,4.30234,Loss,true

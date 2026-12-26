@@ -1,0 +1,11 @@
+# Apache Builds Small Test (Minified) Read (Reused) Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,2951.4,0.125496,94.6661ms,2632,160,182.263,850.469,0.0801671,0.811434,Win,true
+Jsonifier (two-stage),2808.2,0.184231,97.9436ms,2632,160,433.873,893.837,0.0573699,0.854023,Loss,true
+simdjson (ondemand),2292.2,0.124367,122.114ms,2632,80,148.377,1095.05,0.0639649,1.05276,Loss,true
+Glaze,2230.53,0.115299,117.342ms,2632,80,134.678,1125.33,0.0133277,1.08399,Loss,true
+simdjson (reflection),2067.58,0.116052,135.068ms,2632,80,158.797,1214.01,0.368939,1.16997,Loss,true

@@ -1,0 +1,10 @@
+# Bool Test Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,5302.87,0.213977,19.8475ms,905,160,19.4056,162.756,0.00384025,0.389517,Win,true
+Glaze,3592.92,0.0680051,28.4376ms,905,320,8.53957,240.216,0.0948767,0.609599,Loss,true
+simdjson (reflection),1606.28,0.100617,56.4179ms,905,80,23.3821,537.312,0.00697869,1.46186,Loss,true
+simdjson (ondemand),573.497,0.0574295,158.162ms,905,30,22.4092,1504.93,0.0464921,4.23753,Loss,true

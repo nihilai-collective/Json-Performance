@@ -1,0 +1,11 @@
+# Mesh Small Sparse Test (Minified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,3580.71,0.0473723,35.2171ms,1219,1280,30.278,324.664,0.116331,0.634302,Win,true
+Jsonifier (two-stage),3382.92,0.0933773,36.7755ms,1219,320,32.9501,343.647,0.000909355,0.675569,Loss,true
+Glaze,3156.93,0.0706809,39.6028ms,1219,320,21.6787,368.247,0.033107,0.72651,Loss,true
+simdjson (reflection),2793.28,0.141834,45.7395ms,1219,80,27.8758,416.188,0.123293,0.829368,Loss,true
+simdjson (ondemand),2581.49,0.0740192,48.0633ms,1219,30,3.33333,450.333,0.0148017,0.903527,Loss,true

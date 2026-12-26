@@ -1,0 +1,11 @@
+# Twitter Sparse Test (Prettified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier (two-stage),11747.5,0.0950801,5235.27ms,631514,4890,1.16189e+07,51267,0.209824,0.210613,Win,true
+simdjson (reflection),8995.8,0.444833,6501.45ms,631514,30,2.66073e+06,66948.9,0.040313,0.275045,Tie,true
+simdjson (ondemand),8943.48,0.46207,6916.93ms,631514,640,6.19651e+07,67340.5,0.0831683,0.276664,Tie,true
+Jsonifier,8366.8,0.63974,7353.38ms,631514,80,1.69646e+07,71981.9,0.0273084,0.295764,Loss,true
+Glaze,3244.04,0.0560132,9619.66ms,631514,2560,2.76832e+07,185651,0.0511575,0.763078,Loss,true

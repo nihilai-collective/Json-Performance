@@ -1,0 +1,11 @@
+# Marine IK Sparse Test (Prettified) Read (Reused) Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,40521,0.129987,8925.18ms,7351818,320,1.61874e+07,173027,0.0397828,0.0610881,Win,true
+Glaze,19134.9,0.296548,9505.58ms,7351818,30,3.54199e+07,366411,0.0447294,0.129376,Loss,true
+Jsonifier (two-stage),15103.8,0.177372,5997.13ms,7351818,640,4.3388e+08,464204,0.174994,0.163902,Loss,true
+simdjson (ondemand),11141.7,0.210004,8151.02ms,7351818,80,1.39712e+08,629282,0.322079,0.222193,Tie,true
+simdjson (reflection),11140.4,0.127586,8128.47ms,7351818,160,1.03159e+08,629350,0.177647,0.222216,Tie,true

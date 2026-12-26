@@ -1,0 +1,11 @@
+# Marine IK Small Sparse Test (Prettified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,23050.1,0.0301858,79.2482ms,18245,640,33.2296,754.867,0.151907,0.103634,Win,true
+Jsonifier (two-stage),14032.7,0.0387984,129.727ms,18245,320,74.0595,1239.94,0.0800806,0.172607,Loss,true
+Glaze,12734,0.0908676,138.736ms,18245,30,46.2483,1366.4,0.149031,0.190759,Loss,true
+simdjson (reflection),10840.6,0.159661,167.238ms,18245,80,525.376,1605.06,0.195858,0.224638,Loss,true
+simdjson (ondemand),10546.8,0.223631,171.412ms,18245,80,1088.94,1649.78,0.0606511,0.230676,Loss,true

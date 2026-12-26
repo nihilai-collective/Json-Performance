@@ -1,0 +1,11 @@
+# Canada Small Sparse Test (Prettified) Read (Reused) Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,34378.5,0.491835,36.5142ms,11902,30,79.1092,330.167,0.101061,0.0661822,Win,true
+Glaze,17945.7,0.291692,65.4937ms,11902,40,136.154,632.5,0.0263574,0.13232,Loss,true
+Jsonifier (two-stage),16507.5,0.0415211,71.6627ms,11902,320,26.0834,687.603,0.154737,0.143791,Loss,true
+simdjson (reflection),11603.3,0.0934544,102.094ms,11902,80,66.8601,978.225,0.179216,0.207332,Loss,true
+simdjson (ondemand),11215.8,0.0829885,102.941ms,11902,80,56.4297,1012.02,0.0692161,0.214782,Loss,true

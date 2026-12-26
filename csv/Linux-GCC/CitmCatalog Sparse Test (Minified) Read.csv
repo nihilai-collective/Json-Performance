@@ -1,0 +1,11 @@
+# CitmCatalog Sparse Test (Minified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+Jsonifier,9122.86,0.10135,5239.61ms,500299,1280,3.59627e+06,52299.6,0.203628,0.27124,Win,true
+Jsonifier (two-stage),7096.66,0.522477,6616.7ms,500299,30,3.70175e+06,67231.9,0.0198358,0.348708,Loss,true
+Glaze,6127.18,0.213538,7708.41ms,500299,160,4.42394e+06,77869.8,0.148409,0.40392,Loss,true
+simdjson (reflection),5519.4,0.136587,8698.96ms,500299,1280,1.78444e+07,86444.5,0.100625,0.44838,Loss,true
+simdjson (ondemand),5382.5,0.167298,8953.69ms,500299,320,7.03753e+06,88643.2,0.180012,0.45979,Loss,true
