@@ -1,0 +1,10 @@
+# Instruments Small Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,2291.34,0.239819,8198.68ms,7932,2560,160471,3301.37,0.429186,1.67524,5.7853,1.11914,0.00203655,0,0,Win,true
+Jsonifier (two-stage),2239.45,0.298193,8219.66ms,7932,1280,129864,3377.86,0.148358,1.71964,5.56884,1.07564,0.00205211,0,0,Loss,true
+simdjson (ondemand),1826.14,0.307741,8244.01ms,7932,80,13000.5,4142.38,0.235321,2.10061,7.4357,1.12267,0.00316755,0,0,Loss,true
+Glaze,1546.86,0.197545,8321.37ms,7932,2560,238910,4890.25,0.395719,2.44528,8.95966,1.67688,0.00331834,0,0,Loss,true

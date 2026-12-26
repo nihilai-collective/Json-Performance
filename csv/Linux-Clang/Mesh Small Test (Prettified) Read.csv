@@ -1,0 +1,10 @@
+# Mesh Small Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier (two-stage),1118.02,0.383922,8088.21ms,2157,30,1496.96,1839.93,0.097734,3.57747,12.4443,2.59836,0.00896307,0,0,Win,true
+Jsonifier,1023.42,0.328948,8086.59ms,2157,2560,111915,2010,0.0928085,3.85261,14.2411,2.76774,0.00753252,0,0,Loss,true
+simdjson (ondemand),857.933,0.432983,8206.85ms,2157,1280,137958,2397.71,0.0207512,4.54692,16.0107,2.88456,0.00790088,0,0,Loss,true
+Glaze,800.668,0.268151,8135.54ms,2157,30,1423.89,2569.2,0.230172,4.89108,18.4001,3.80436,0.00897852,0,0,Loss,true

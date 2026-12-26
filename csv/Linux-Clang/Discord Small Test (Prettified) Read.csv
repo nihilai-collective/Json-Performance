@@ -1,0 +1,10 @@
+# Discord Small Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,1545.2,0.428934,8242.34ms,6701,1280,402813,4135.76,0.0206322,2.45832,7.63871,1.49702,0.00335608,0,0,Win,true
+Jsonifier (two-stage),1449.6,0.280998,8265.94ms,6701,2560,392850,4408.5,0.314291,2.62413,7.83694,1.49705,0.00303814,0,0,Loss,true
+simdjson (ondemand),1245.46,0.204766,8288.95ms,6701,40,4415.61,5131.07,0.0742761,3.06851,9.29757,1.63289,0.0066408,0,0,Loss,true
+Glaze,1217.23,0.253793,8316.61ms,6701,2560,454496,5250.09,0.0724471,3.104,11.0863,2.18408,0.00362061,0,0,Loss,true
