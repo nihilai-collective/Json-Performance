@@ -1,0 +1,10 @@
+# Semantic Scholar Sparse Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier (two-stage),5750.27,0.104142,5899.1ms,10377903,40,1.28515e+08,1.72116e+06,0.225603,0.635126,2.01063,0.291061,0.00317226,0,0,Win,true
+simdjson (ondemand),5259.31,0.0874144,6403.39ms,10377903,30,8.11799e+07,1.88183e+06,0.0721011,0.693983,2.09381,0.326683,0.00454829,0,0,Loss,true
+Jsonifier,3883.56,0.039417,8476.58ms,10377903,160,1.61453e+08,2.54847e+06,0.0760866,0.941052,2.42315,0.463958,0.00510748,0,0,Loss,true
+Glaze,3346.04,0.152733,9738.6ms,10377903,160,3.26547e+09,2.95787e+06,0.00172826,1.09136,4.34322,0.76416,0.00625717,0,0,Loss,true

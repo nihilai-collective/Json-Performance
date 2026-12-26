@@ -1,0 +1,10 @@
+# Update Center Test (Minified) Read (Reused) Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,1387.13,0.197277,9008.77ms,532959,320,1.67206e+08,366417,0.0432628,2.63801,8.15322,1.58381,0.0242361,0,0,Win,true
+Jsonifier (two-stage),1136.13,0.158877,5103.47ms,532959,320,1.6166e+08,447370,0.0775534,3.21137,10.2707,1.92109,0.029818,0,0,Loss,true
+simdjson (ondemand),1030.06,0.188185,5294.98ms,532959,160,1.37961e+08,493438,0.235105,3.54689,10.7833,2.02833,0.0246283,0,0,Loss,true
+Glaze,985.733,0.173964,5389.21ms,532959,160,1.28738e+08,515626,0.209287,3.71626,12.7451,2.33882,0.0397578,0,0,Loss,true

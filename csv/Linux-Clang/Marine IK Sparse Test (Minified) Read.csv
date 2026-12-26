@@ -1,0 +1,10 @@
+# Marine IK Sparse Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,20768.6,0.328869,6393.76ms,1834197,320,2.45512e+07,84224.6,0.677568,0.17581,0.534079,0.0475386,6.44867e-06,0,0,Win,true
+Glaze,13005.2,0.178135,7702.71ms,1834197,640,3.67397e+07,134502,0.0258526,0.282263,0.973276,0.0791432,1.18035e-05,0,0,Loss,true
+simdjson (ondemand),3953.36,0.248377,7867.02ms,1834197,640,7.72968e+08,442466,0.149495,0.922807,4.0642,0.783637,0.000183495,0,0,Loss,true
+Jsonifier (two-stage),3876.69,0.14247,7978.97ms,1834197,640,2.64481e+08,451217,0.112751,0.941521,2.82139,0.220862,9.27168e-05,0,0,Loss,true

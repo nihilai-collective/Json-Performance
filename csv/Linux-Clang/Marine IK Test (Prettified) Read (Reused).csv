@@ -1,0 +1,10 @@
+# Marine IK Test (Prettified) Read (Reused) Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier (two-stage),2348.64,0.124071,5307.5ms,7351818,80,1.09746e+09,2.98524e+06,0.133081,1.55209,6.64184,1.3901,0.00788412,0,0,Win,true
+simdjson (ondemand),2083.17,0.0893717,5844.79ms,7351818,80,7.23821e+08,3.36566e+06,0.110981,1.74976,8.16386,1.36596,0.00431205,0,0,Loss,true
+Jsonifier,2007.73,0.0564979,6073.99ms,7351818,80,3.11409e+08,3.49212e+06,0.0483684,1.81218,8.1044,1.82843,0.00709109,0,0,Loss,true
+Glaze,1641.4,0.118001,7201.76ms,7351818,40,1.01622e+09,4.2715e+06,0.202625,2.22376,10.2617,2.07552,0.00972295,0,0,Loss,true

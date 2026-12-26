@@ -1,0 +1,10 @@
+# Mesh Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** Clang-24.0.0
+
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Position,Converged
+Jsonifier,1171.53,0.159031,8860.2ms,650573,160,1.13494e+08,529595,0.0747712,3.12585,16.9179,3.2305,0.0076,0,0,Win,true
+Jsonifier (two-stage),1066.16,0.140082,9631.06ms,650573,320,2.1265e+08,581937,0.00146925,3.42705,18.005,3.65822,0.00963252,0,0,Loss,true
+Glaze,992.753,0.158264,5028.23ms,650573,320,3.13057e+08,624964,0.141507,3.68877,18.756,3.62701,0.0104294,0,0,Loss,true
+simdjson (ondemand),921.991,0.144314,5361.34ms,650573,160,1.50895e+08,672930,0.0267382,3.96305,20.1858,3.22227,0.00736525,0,0,Loss,true
