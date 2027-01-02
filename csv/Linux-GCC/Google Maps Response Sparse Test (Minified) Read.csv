@@ -1,0 +1,11 @@
+# Google Maps Response Sparse Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Core(TM) i9-14900KF-AVX2
+#**OS:** Linux-7.0.0-56-generic
+#**Compiler:** GCC-16.2.1
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,3221.86,3496.37,0.0377757,0.172385,8530.36,1.61313,6.50339,0.978074,0.00277192,1.17381e-05,4.06851e-06,4890,1067.27ms,11812
+Jsonifier (two-stage),Loss,true,3149.91,3576.23,0.0631468,0.0145689,6527.75,1.65154,8.47833,1.25135,0.00289179,1.32942e-05,2.44719e-06,1280,1079.42ms,11812
+Glaze,Loss,true,2770.86,4065.45,0.0986549,0.00434319,20590.4,1.87353,8.99619,1.54766,0.00229441,1.508e-05,9.19351e-06,1280,1124.53ms,11812
+simdjson (reflection),Loss,true,2480.37,4541.58,0.0448284,0.239452,20268.9,2.09082,8.25034,1.20699,0.00187132,2.82891e-05,1.53045e-05,4890,1174.77ms,11812
+simdjson (ondemand),Loss,true,2467.74,4564.82,0.0499098,0.0131714,13288,2.10787,9.70742,1.55554,0.002828,1.75272e-05,6.15105e-06,2560,1180.37ms,11812

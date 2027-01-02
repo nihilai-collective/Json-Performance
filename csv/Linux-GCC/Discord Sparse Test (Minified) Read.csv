@@ -1,0 +1,11 @@
+# Discord Sparse Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Core(TM) i9-14900KF-AVX2
+#**OS:** Linux-7.0.0-56-generic
+#**Compiler:** GCC-16.2.1
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,3273.61,16421.5,0.0271268,0.255448,50800,1.57398,6.97865,1.32987,0.00214053,1.99023e-05,1.16628e-05,2560,2375.98ms,56369
+Jsonifier (two-stage),Loss,true,2593.01,20731.8,0.030225,0.197304,100519,1.97467,9.80356,1.50468,0.00226817,1.83847e-05,1.07134e-05,2560,2807.42ms,56369
+simdjson (reflection),Loss,true,2160,24887.8,0.0296254,0.199475,265834,2.36446,9.44391,1.55029,0.00406487,2.96541e-05,1.81901e-05,4890,3229.34ms,56369
+simdjson (ondemand),Loss,true,2142.38,25092.5,0.118201,0.1271,2.25202e+06,2.3892,9.67662,1.59627,0.00602113,3.75733e-05,2.31108e-05,2560,3246.59ms,56369
+Glaze,Loss,true,1632.53,32929,0.187505,0.0331436,1.8642e+07,3.12647,15.1341,3.06821,0.00957825,5.30865e-05,3.14028e-05,4890,4020.68ms,56369

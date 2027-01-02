@@ -1,0 +1,11 @@
+# Apache Builds Small Sparse Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Core(TM) i9-14900KF-AVX2
+#**OS:** Linux-7.0.0-56-generic
+#**Compiler:** GCC-16.2.1
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,4849.5,517.594,0.221349,0.53512,6418.61,1.15118,4.53495,0.75,0.000381959,1.82588e-05,4.97262e-06,4890,768.902ms,2632
+Jsonifier (two-stage),Loss,true,3353.81,748.423,0.123576,0.0764566,1094.89,1.62203,6.85904,0.996961,0.000762253,1.69192e-05,5.63972e-06,1280,792.854ms,2632
+simdjson (reflection),Loss,true,2939.32,853.962,0.153947,0.170968,138.264,1.87396,6.22378,0.881459,0.00128229,5.69909e-05,0,80,806.638ms,2632
+Glaze,Loss,true,2894,867.337,0.0846001,0.491897,172.293,1.87745,7.99316,1.4943,0.000382314,1.06858e-05,4.74924e-06,320,800.914ms,2632
+simdjson (ondemand),Loss,true,2683.49,935.375,0.154146,0.711196,166.313,2.04432,7.40008,1.22378,0.000389438,9.49848e-06,0,80,817.341ms,2632

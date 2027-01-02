@@ -1,0 +1,11 @@
+# Twitter Small Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Core(TM) i9-14900KF-AVX2
+#**OS:** Linux-7.0.0-56-generic
+#**Compiler:** GCC-16.2.1
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,3267.54,1111.42,0.321644,0.572664,62490.1,1.64731,4.92516,0.852416,0.000267438,4.47342e-05,2.0568e-05,4890,829.226ms,3808
+Jsonifier (two-stage),Loss,true,2696.42,1346.82,0.130124,0.0935357,1965.69,1.98204,6.99632,0.965074,0.000793149,3.69288e-05,1.64128e-06,640,849.921ms,3808
+simdjson (reflection),Loss,true,2548.54,1424.97,0.344207,0.0990268,7698.41,2.0771,7.19722,0.991597,0.000274094,0.000145253,5.58036e-05,320,868.991ms,3808
+simdjson (ondemand),Tie,true,2456.57,1478.32,0.0642749,0.199189,4414.95,2.16145,7.19695,1.25945,0.000310239,6.33689e-05,2.54013e-05,4890,869.646ms,3808
+Glaze,Tie,true,2456.38,1478.44,0.159117,0.359568,7083.5,2.14896,8.32458,1.51681,0.000331744,2.5645e-05,5.74449e-06,1280,869.256ms,3808

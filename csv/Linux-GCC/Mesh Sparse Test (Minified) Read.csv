@@ -1,0 +1,11 @@
+# Mesh Sparse Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Core(TM) i9-14900KF-AVX2
+#**OS:** Linux-7.0.0-56-generic
+#**Compiler:** GCC-16.2.1
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,3896.21,159241,0.0625502,0.0637533,2.53983e+07,1.30096,6.91017,1.27797,0.00164845,0.00150709,4.91256e-05,2560,8514.52ms,650573
+Glaze,Loss,true,2855.57,217272,0.0450889,0.183434,1.22845e+07,1.78574,8.04512,1.34305,0.00297064,0.00808155,0.000111611,1280,5750.97ms,650573
+Jsonifier (two-stage),Loss,true,2629.13,235985,0.181571,0.0419456,2.93754e+07,1.9401,10.0242,1.52866,0.00343231,0.0147425,0.000139627,160,6283.49ms,650573
+simdjson (ondemand),Loss,true,2389.74,259625,0.157375,0.129887,2.67107e+07,2.11133,11.2858,1.41511,0.000577289,0.0275392,0.00017573,160,6771.75ms,650573
+simdjson (reflection),Loss,true,2378.53,260848,0.135924,0.204116,4.02268e+07,2.12542,11.7516,1.81329,0.000483305,0.0176367,0.000111853,320,6889.17ms,650573

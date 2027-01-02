@@ -1,0 +1,11 @@
+# Canada Small Sparse Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Core(TM) i9-14900KF-AVX2
+#**OS:** Linux-7.0.0-56-generic
+#**Compiler:** GCC-16.2.1
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,20474.9,230.7,0.375908,0.388601,22.5621,0.297281,1.09065,0.12336,0.000403796,0,0,30,739.626ms,4953
+Glaze,Loss,true,13756.6,343.367,0.177444,0.251767,11.1368,0.420695,1.62164,0.209772,0.000201898,2.69197e-05,1.34599e-05,30,751.02ms,4953
+Jsonifier (two-stage),Loss,true,8484.19,556.747,0.132971,0.207808,175.381,0.654856,3.00787,0.205936,0.00028455,1.26186e-05,2.52372e-06,320,775.922ms,4953
+simdjson (ondemand),Loss,true,7000.76,674.719,0.0678815,0.0590691,1025.79,0.782385,3.80598,0.451847,0.00040491,1.33773e-05,8.34016e-06,4890,781.49ms,4953
+simdjson (reflection),Loss,true,6719.41,702.971,0.101314,0.122687,2480.4,0.816229,3.78114,0.44357,0.000404085,1.0322e-05,4.25265e-06,4890,782.923ms,4953

@@ -1,0 +1,11 @@
+# Instruments Small Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Core(TM) i9-14900KF-AVX2
+#**OS:** Linux-7.0.0-56-generic
+#**Compiler:** GCC-16.2.1
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Cache References/Byte,Cache Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,4065.98,1860.45,0.0586091,0.292735,5813.98,1.28396,5.02408,1.0377,0.00065485,1.70674e-05,6.90945e-06,4890,907.416ms,7932
+Jsonifier (two-stage),Loss,true,3476.25,2176.06,0.0697777,0.51067,2951.12,1.5218,6.21596,1.04778,0.000461639,1.73348e-05,5.31865e-06,1280,943.251ms,7932
+simdjson (reflection),Loss,true,2834.28,2668.94,0.0470284,0.331252,7703.86,1.83786,7.80005,1.07426,0.000466465,4.22817e-05,2.19659e-05,4890,992.349ms,7932
+simdjson (ondemand),Loss,true,2441.12,3098.8,0.101087,0.0678141,294.372,2.14075,8.38477,1.37973,0.000949739,5.88334e-05,8.40477e-06,30,1032.99ms,7932
+Glaze,Loss,true,2347.92,3221.81,0.0424174,0.160036,9132.64,2.21527,8.5029,1.67045,0.0019828,2.5369e-05,9.30713e-06,4890,1049.34ms,7932
