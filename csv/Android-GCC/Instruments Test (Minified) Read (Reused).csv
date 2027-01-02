@@ -1,0 +1,11 @@
+# Instruments Test (Minified) Read (Reused) Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,2683.3,0.0488953,4150.43ms,108313,2560,906978,38495.6,0.0644139,Win,true
+Jsonifier (two-stage),1861.98,0.0747702,5874.22ms,108313,320,550576,55476,0.0332292,Loss,true
+Glaze,1826.82,0.0269449,5981.99ms,108313,4890,1.13509e+06,56543.8,0.0139666,Loss,true
+simdjson (ondemand),1217.04,0.033291,8810.91ms,108313,2560,2.04385e+06,84874.5,0.00266103,Loss,true
+simdjson (reflection),1149.72,0.0493063,9306.38ms,108313,2560,5.02366e+06,89843.7,0.00200344,Loss,true

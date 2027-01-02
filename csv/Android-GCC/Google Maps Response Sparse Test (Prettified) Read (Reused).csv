@@ -1,0 +1,11 @@
+# Google Maps Response Sparse Test (Prettified) Read (Reused) Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier (two-stage),3839.8,0.0396764,678.426ms,25388,40,250.359,6305.5,0.0142753,Win,true
+simdjson (reflection),3238.35,0.0299872,792.567ms,25388,40,201.067,7476.6,0.000445837,Loss,true
+simdjson (ondemand),3018.65,0.312445,818.483ms,25388,1280,803873,8020.76,0.122684,Loss,true
+Jsonifier,2526.91,0.0345292,1040.6ms,25388,30,328.378,9581.63,0.171215,Loss,true
+Glaze,2361.24,0.0271018,1098.89ms,25388,40,308.913,10253.9,0.0383741,Loss,true

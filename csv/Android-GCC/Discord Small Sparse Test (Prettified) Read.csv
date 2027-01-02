@@ -1,0 +1,11 @@
+# Discord Small Sparse Test (Prettified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier (two-stage),3622.77,0.085873,191.355ms,6701,80,183.57,1764,0.0198452,Win,true
+simdjson (reflection),3401.25,0.172571,202.047ms,6701,80,841.063,1878.89,0.138852,Loss,true
+simdjson (ondemand),3019.19,0.117575,228.722ms,6701,80,495.471,2116.65,0.00826847,Loss,true
+Glaze,2192.26,0.0487756,309.255ms,6701,80,161.73,2915.06,0.0338873,Loss,true
+Jsonifier,2180.09,0.110867,312.802ms,6701,30,316.851,2931.33,0.00568537,Loss,true

@@ -1,0 +1,11 @@
+# Github Events Test (Minified) Read (Reused) Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,2010.61,0.0405033,3239.6ms,53331,4890,513325,25296,0.0339128,Win,true
+Glaze,1833.29,0.0440351,3538.1ms,53331,4890,729800,27742.7,0.022278,Loss,true
+Jsonifier (two-stage),1680.67,0.0375239,3721.28ms,53331,4890,630552,30262.1,0.0231269,Loss,true
+simdjson (ondemand),1427.49,0.0713669,4350.54ms,53331,2560,1.65518e+06,35629.2,0.000285053,Loss,true
+simdjson (reflection),1315.29,0.0396278,4671.14ms,53331,4890,1.14823e+06,38668.7,0.0710934,Loss,true

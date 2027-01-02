@@ -1,0 +1,11 @@
+# Discord Test (Prettified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,2191.74,0.119846,3624.81ms,83958,4890,9.37343e+06,36531.9,0.0607794,Win,true
+Jsonifier (two-stage),1885.44,0.0939046,4314.09ms,83958,40,63611,42466.8,0.0566253,Loss,true
+Glaze,1720.66,0.0947162,4626.24ms,83958,4890,9.49925e+06,46533.5,0.0522539,Loss,true
+simdjson (ondemand),1437.31,0.152622,5550.83ms,83958,1280,9.25277e+06,55707.4,0.0855139,Loss,true
+simdjson (reflection),1294.38,0.190895,6169.65ms,83958,1280,1.78484e+07,61858.7,0.382247,Loss,true

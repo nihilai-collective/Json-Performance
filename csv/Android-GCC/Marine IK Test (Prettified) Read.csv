@@ -1,0 +1,11 @@
+# Marine IK Test (Prettified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,1922.3,0.3234,5469.44ms,7351818,80,1.11305e+10,3.64732e+06,0.043964,Win,true
+Jsonifier (two-stage),1869.19,0.108696,5642.92ms,7351818,30,4.98694e+08,3.75095e+06,0.0737217,Loss,true
+simdjson (reflection),1671.77,0.0700721,6296.72ms,7351818,80,6.90899e+08,4.19389e+06,0.0166246,Loss,true
+Glaze,1621.66,0.104746,6482.03ms,7351818,80,1.64072e+09,4.32349e+06,0.151127,Loss,true
+simdjson (ondemand),1501.73,0.12292,7024.08ms,7351818,40,1.31739e+09,4.66877e+06,0.0144998,Loss,true

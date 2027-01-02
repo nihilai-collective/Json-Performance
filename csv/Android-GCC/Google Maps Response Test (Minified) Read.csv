@@ -1,0 +1,11 @@
+# Google Maps Response Test (Minified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,1813.13,0.0560086,643.519ms,11812,40,484.349,6212.9,0.198368,Win,true
+Jsonifier (two-stage),1380.28,0.17232,813.703ms,11812,4890,967152,8161.26,0.113174,Loss,true
+Glaze,1289.23,0.175326,863.712ms,11812,4890,1.14759e+06,8737.6,0.155392,Loss,true
+simdjson (reflection),997.738,0.330063,1157.04ms,11812,80,111096,11290.3,0.410546,Loss,true
+simdjson (ondemand),714.265,0.226882,1546.26ms,11812,4890,6.2609e+06,15771.2,0.201743,Loss,true

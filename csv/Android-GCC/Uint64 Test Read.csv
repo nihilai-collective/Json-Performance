@@ -1,0 +1,10 @@
+# Uint64 Test Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,649.244,0.186605,9378.61ms,501973,640,1.21164e+09,737348,0.00384726,Win,true
+simdjson (reflection),476.602,0.391838,6358.94ms,501973,80,1.23923e+09,1.00444e+06,0.289851,Loss,true
+Glaze,465.248,0.261111,6471.73ms,501973,320,2.30989e+09,1.02895e+06,0.0517982,Loss,true
+simdjson (ondemand),223.705,0.362706,6621.07ms,501973,40,2.40979e+09,2.13996e+06,0.158092,Loss,true

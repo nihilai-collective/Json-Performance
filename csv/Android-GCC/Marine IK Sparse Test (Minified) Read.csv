@@ -1,0 +1,11 @@
+# Marine IK Sparse Test (Minified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Glaze,9772.26,0.088781,9145.44ms,1834197,640,1.6163e+07,178999,0.0019152,Win,true
+Jsonifier (two-stage),2493.85,0.0525505,8917.4ms,1834197,640,8.6953e+07,701416,0.089214,Loss,true
+simdjson (reflection),2242.05,0.115055,9900.28ms,1834197,320,2.57847e+08,780190,0.102757,Loss,true
+simdjson (ondemand),2192.06,0.186678,5018.75ms,1834197,320,7.10103e+08,797983,0.321807,Loss,true
+Jsonifier,787.799,0.110578,6880.24ms,1834197,40,2.41134e+08,2.2204e+06,0.0457936,Loss,true

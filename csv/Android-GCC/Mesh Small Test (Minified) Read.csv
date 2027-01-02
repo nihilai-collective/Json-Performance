@@ -1,0 +1,11 @@
+# Mesh Small Test (Minified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,1056.45,0.0923752,122.379ms,1219,160,165.324,1100.41,0.0426161,Win,true
+Jsonifier (two-stage),851.327,0.135651,149.091ms,1219,80,274.504,1365.55,0.018311,Loss,true
+Glaze,692.915,0.158191,181.409ms,1219,80,563.512,1677.74,0.00372512,Loss,true
+simdjson (reflection),615.103,0.177473,201.85ms,1219,40,450.025,1889.97,0.473579,Loss,true
+simdjson (ondemand),552.253,0.169222,226.682ms,1219,30,380.685,2105.07,0.00475067,Loss,true

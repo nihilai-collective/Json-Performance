@@ -1,0 +1,11 @@
+# Instruments Sparse Test (Minified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier (two-stage),2884.34,0.0266844,3641.34ms,108313,30,2739.71,35812.5,0.0847723,Win,true
+simdjson (ondemand),2662.31,0.184849,3942.51ms,108313,80,411500,38799.1,0.054251,Loss,true
+simdjson (reflection),2532.1,0.0578527,4148.96ms,108313,40,22279.6,40794.3,0.203881,Loss,true
+Glaze,2263.85,0.145686,4516.05ms,108313,2560,1.13121e+07,45628.2,0.0905798,Loss,true
+Jsonifier,1873.93,0.0191115,5583.47ms,108313,30,3329.42,55122.4,0.0218859,Loss,true

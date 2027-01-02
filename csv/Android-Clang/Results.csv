@@ -1,0 +1,17 @@
+# Json-Performance: Jsonifier (Fused vs Two-Stage) vs Glaze vs simdjson (SVE2, Pixel 10) Stage Results
+#CPU: Google Tensor G5 (Cortex-X4)-SVE2
+#OS: Android-16
+#Compiler: Clang-23.1.6
+
+# Json-Performance: Jsonifier (Fused vs Two-Stage) vs Glaze vs simdjson (SVE2, Pixel 10) Stage Config
+
+ClearCpuCachesBeforeIterations,MeasuredIterationCount,MaxIterationCount,IncludeNonConvergedResults,ConvergenceThreshold (%),MaxTimeInS,RseThreshold (%),MaxK,MinK
+true,100,100000,true,2.5,5,5,100000,30
+
+Library,Wins,Ties,Losses
+Jsonifier,192,2,115
+Jsonifier (two-stage),78,2,112
+Glaze,28,7,274
+simdjson (ondemand),9,5,188
+Jsonifier (combined),271,1,37
+simdjson (combined),9,5,188

@@ -1,0 +1,11 @@
+# Twitter Test (Prettified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,1968.44,0.0534377,7821.83ms,631514,1280,3.42157e+07,305957,0.0823977,Win,true
+Jsonifier (two-stage),1732.41,0.0474303,8876.86ms,631514,1280,3.48005e+07,347641,0.169789,Loss,true
+Glaze,1728.69,0.078343,8891.48ms,631514,640,4.76775e+07,348391,0.0595277,Loss,true
+simdjson (reflection),1471.98,0.078196,5205.91ms,631514,640,6.55106e+07,409149,0.131969,Loss,true
+simdjson (ondemand),1452.7,0.0716039,5279.78ms,631514,640,5.63982e+07,414578,0.117119,Loss,true

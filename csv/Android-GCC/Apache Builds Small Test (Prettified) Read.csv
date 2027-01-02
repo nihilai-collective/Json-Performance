@@ -1,0 +1,11 @@
+# Apache Builds Small Test (Prettified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,2085.9,0.141159,175.342ms,3370,30,141.909,1540.77,0.228798,Win,true
+Jsonifier (two-stage),1858.12,0.0672621,187.114ms,3370,160,216.558,1729.64,0.0480821,Loss,true
+Glaze,1698,0.089109,198.374ms,3370,160,455.145,1892.75,0.00924666,Loss,true
+simdjson (reflection),1457.18,0.337409,228.89ms,3370,1280,70885.1,2205.55,0.214123,Loss,true
+simdjson (ondemand),1305.08,0.254661,261.399ms,3370,640,25170.4,2462.59,0.74907,Loss,true

@@ -1,0 +1,10 @@
+# Apache Builds Small Sparse Test (Minified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** Clang-23.1.6
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier (two-stage),2252.71,0.126746,122.718ms,2632,160,319.116,1114.24,0.0611028,Win,true
+Jsonifier,1988.5,0.443784,132.067ms,2632,1280,40167.5,1262.29,1.33488,Loss,true
+simdjson (ondemand),1624.04,0.196546,168.306ms,2632,40,369.122,1545.58,0.0253347,Loss,true
+Glaze,1328.17,0.267409,186.33ms,2632,4890,124889,1889.87,0.163947,Loss,true

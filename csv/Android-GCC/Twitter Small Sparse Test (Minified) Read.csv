@@ -1,0 +1,11 @@
+# Twitter Small Sparse Test (Minified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier (two-stage),3792.25,0.213801,82.2604ms,2889,40,96.5122,726.525,0.243718,Win,true
+simdjson (ondemand),3293.01,0.0692039,93.1076ms,2889,320,107.281,836.672,0.0489529,Loss,true
+simdjson (reflection),3202.98,0.0945798,96.6298ms,2889,160,105.902,860.188,0.0537385,Loss,true
+Jsonifier,2236.18,0.110292,134.665ms,2889,80,147.726,1232.09,0.029413,Loss,true
+Glaze,2125.04,0.105399,142.161ms,2889,80,149.392,1296.53,0.175162,Loss,true

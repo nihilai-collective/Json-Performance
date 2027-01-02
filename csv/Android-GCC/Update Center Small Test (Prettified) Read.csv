@@ -1,0 +1,11 @@
+# Update Center Small Test (Prettified) Read Test Results 
+#**CPU:** Google Tensor G5 (Cortex-X4)-SVE2
+#**OS:** Android-16
+#**Compiler:** GCC-16.2.0
+
+Library,Throughput (MiB/s),RSE (%),Total Run Time,File Size (Bytes),Window Samples,Variance,Latency / Run (ns),Mean Convergence (%),Position,Converged
+Jsonifier,2250.65,0.239473,238.258ms,5312,30,871.637,2250.87,0.346807,Win,true
+Glaze,1973.55,0.241702,269.265ms,5312,30,1154.78,2566.9,0.268086,Loss,true
+simdjson (ondemand),1851.36,0.391939,288.861ms,5312,80,9201.56,2736.32,0.0521043,Tie,true
+Jsonifier (two-stage),1843.53,0.174483,290.685ms,5312,80,1839.14,2747.95,0.241414,Tie,true
+simdjson (reflection),1612.92,0.228956,324.969ms,5312,640,33095.7,3140.83,0.110463,Loss,true
