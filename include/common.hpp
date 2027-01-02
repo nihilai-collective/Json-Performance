@@ -34,7 +34,7 @@ namespace tests {
 	inline constexpr benchmarksuite::string_literal graphs_path{ base_path + "/graphs/" + current_path + "/" };
 	inline constexpr benchmarksuite::string_literal jsonifier_library_name{ "Jsonifier (stage-1)" };
 	inline constexpr benchmarksuite::string_literal simdjson_library_name{ "simdjson (stage-1)" };
-	inline constexpr benchmarksuite::string_literal stage_name{ "Json-Performance: Stage-1 Parsing vs simdjson-opt (AVX512, AMD)" };
+	inline constexpr benchmarksuite::string_literal stage_name{ "Json-Performance: Stage-1 Parsing, stage-1-opt vs simdjson-opt (AVX512, AMD)" };
 
 	inline constexpr benchmarksuite::stage_config_data config{ .measured_iteration_count = measured_iteration_count,
 		.max_iteration_count															 = max_iteration_count,

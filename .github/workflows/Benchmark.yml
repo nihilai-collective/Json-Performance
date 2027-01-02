@@ -27,7 +27,7 @@ on:
         default: ''
   push:
     branches:
-      - stage-1-parsing-avx512-amd-vs-simdjson-opt
+      - stage-1-parsing-avx512-amd-stage-1-opt
 
 jobs:
   Plan:
@@ -309,7 +309,7 @@ jobs:
         if: needs.Await-Legs.result == 'success'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: bash shell/merge-branches.sh stage-1-parsing-avx512-amd-vs-simdjson-opt
+        run: bash shell/merge-branches.sh stage-1-parsing-avx512-amd-stage-1-opt
 
       - name: Delete temporary branches
         if: always()

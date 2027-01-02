@@ -43,7 +43,7 @@ endforeach()
 FetchContent_Declare(
   Jsonifier
   GIT_REPOSITORY https://github.com/nihilai-collective/jsonifier.git
-  GIT_TAG main
+  GIT_TAG stage-1-opt
   GIT_SHALLOW TRUE
 )
 FetchContent_MakeAvailable(Jsonifier)
