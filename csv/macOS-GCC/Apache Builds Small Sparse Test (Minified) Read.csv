@@ -1,0 +1,11 @@
+# Apache Builds Small Sparse Test (Minified) Read Test Results 
+#**CPU:** Apple M1 (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,false,2166.84,1158.4,1.15544,3.91506,229309,1280,133.022ms,2632
+simdjson (reflection),Loss,false,1673.23,1500.14,0.507658,4.34617,283606,4890,162.249ms,2632
+Glaze,Loss,false,1592.32,1576.36,0.963908,2.80163,1.129e+06,4890,179.453ms,2632
+simdjson (ondemand),Loss,true,1235.92,2030.93,3.77103,0,175968,30,203.77ms,2632
+Jsonifier (two-stage),Loss,false,764.52,3283.2,2.43209,2.6,255044,40,129.368ms,2632

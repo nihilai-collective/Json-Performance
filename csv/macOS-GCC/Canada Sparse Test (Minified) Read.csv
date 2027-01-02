@@ -1,0 +1,11 @@
+# Canada Sparse Test (Minified) Read Test Results 
+#**CPU:** Apple M1 (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,false,9775.86,219597,3.65233,6.26161,1.9298e+09,30,6536.21ms,2251027
+Glaze,Loss,true,6180.6,347336,2.64615,0.580427,1.08128e+11,1280,8854.11ms,2251027
+simdjson (reflection),Tie,false,3370.86,636854,2.54561,3.90666,2.10259e+10,80,5046.29ms,2251027
+Jsonifier (two-stage),Tie,false,3289.08,652690,2.00769,6.56421,5.49485e+10,320,8489.95ms,2251027
+simdjson (ondemand),Loss,false,2413.43,889501,2.03976,8.38683,2.10684e+11,640,9915.36ms,2251027

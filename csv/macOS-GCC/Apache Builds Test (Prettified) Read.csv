@@ -1,0 +1,11 @@
+# Apache Builds Test (Prettified) Read Test Results 
+#**CPU:** Apple M1 (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Tie,true,995.411,119373,1.28625,1.66596,7.54417e+08,320,6312ms,124597
+Glaze,Tie,true,986.682,120429,0.450342,0.0749552,7.52983e+08,2560,6968.93ms,124597
+Jsonifier (two-stage),Loss,true,866.918,137066,1.18343,1.12825,1.68394e+09,640,7130.21ms,124597
+simdjson (reflection),Loss,false,827.317,143627,1.31976,6.80731,9.19815e+09,2560,7638.84ms,124597
+simdjson (ondemand),Loss,true,651.993,182249,1.38402,1.67456,4.07185e+09,640,8430.35ms,124597

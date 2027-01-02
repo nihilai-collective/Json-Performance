@@ -1,0 +1,11 @@
+# Twitter Small Sparse Test (Prettified) Read Test Results 
+#**CPU:** Apple M1 (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,4501.23,806.8,1.3871,1.07896,160309,1280,89.662ms,3808
+simdjson (reflection),Tie,true,3487.99,1041.17,0.366024,0.528196,71018.5,4890,114.348ms,3808
+Jsonifier (two-stage),Tie,false,3426.03,1060,1.91822,3.82871,1.05839e+06,2560,112.8ms,3808
+simdjson (ondemand),Loss,true,3123.14,1162.8,2.20549,0.518672,1.68369e+06,2560,121.8ms,3808
+Glaze,Loss,true,2070.94,1753.6,2.32342,0.544465,265606,160,225.074ms,3808

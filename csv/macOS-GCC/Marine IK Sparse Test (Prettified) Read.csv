@@ -1,0 +1,11 @@
+# Marine IK Sparse Test (Prettified) Read Test Results 
+#**CPU:** Apple M1 (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,9599.47,730378,1.23032,0.614949,6.45981e+09,80,9801.07ms,7351818
+Glaze,Loss,true,7951.38,881764,1.11709,0.127852,3.10476e+10,320,5936.3ms,7351818
+Jsonifier (two-stage),Loss,false,3572.75,1.96242e+06,4.23812,8.38537,2.07516e+11,30,5744.72ms,7351818
+simdjson (reflection),Tie,false,3043.72,2.30351e+06,4.20078,9.03235,7.49082e+11,80,6683.93ms,7351818
+simdjson (ondemand),Tie,false,2970.52,2.36027e+06,2.78118,8.51562,6.8945e+11,160,6471.5ms,7351818

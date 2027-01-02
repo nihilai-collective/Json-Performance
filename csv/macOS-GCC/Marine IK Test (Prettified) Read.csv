@@ -1,0 +1,11 @@
+# Marine IK Test (Prettified) Read Test Results 
+#**CPU:** Apple M1 (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Tie,true,1376.62,5.09309e+06,3.70365,1.32022,1.06744e+12,30,8777.9ms,7351818
+simdjson (reflection),Tie,false,1321.28,5.30641e+06,2.54044,4.00155,5.4518e+11,30,8295.04ms,7351818
+Jsonifier (two-stage),Loss,true,1211.8,5.7858e+06,4.87212,0.910583,3.1785e+12,40,8793.77ms,7351818
+Glaze,Loss,true,1017.7,6.88931e+06,1.48798,1.3754,3.15259e+11,30,11061.6ms,7351818
+simdjson (ondemand),Loss,false,801.408,8.74865e+06,4.81712,5.98076,7.10423e+12,40,5625.24ms,7351818

@@ -1,0 +1,11 @@
+# CitmCatalog Test (Prettified) Read Test Results 
+#**CPU:** Apple M1 (Virtual)-NEON
+#**OS:** macOS-25.6.0
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Tie,true,2087.55,526241,1.92478,2.47782,3.28308e+10,320,7283.06ms,1151920
+simdjson (reflection),Tie,true,2026.21,542174,1.00391,1.46117,8.88771e+08,30,8077.63ms,1151920
+Jsonifier (two-stage),Loss,false,1666.82,659072,2.18639,3.42966,6.64465e+10,320,7921.58ms,1151920
+simdjson (ondemand),Loss,true,1557.55,705312,2.18576,2.15133,1.90133e+10,80,5192.49ms,1151920
+Glaze,Loss,false,1272.92,863018,1.94317,5.85495,2.24983e+10,80,5575.82ms,1151920
