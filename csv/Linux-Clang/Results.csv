@@ -1,0 +1,13 @@
+# Json-Performance: Generic Parsing & Streaming vs simdjson On Demand (AVX512, Intel) Stage Results
+#CPU: Intel(R) Xeon(R) 6975P-C-AVX512
+#OS: Linux-7.0.0-1021-aws
+#Compiler: Clang-24.0.0
+
+# Json-Performance: Generic Parsing & Streaming vs simdjson On Demand (AVX512, Intel) Stage Config
+
+ClearCpuCachesBeforeIterations,MeasuredIterationCount,MaxIterationCount,IncludeNonConvergedResults,ConvergenceThreshold (%),MaxTimeInS,RseThreshold (%),MaxK,MinK
+true,100,100000,true,2.5,5,5,100000,30
+
+Library,Wins,Ties,Losses
+Jsonifier (generic),414,2,8
+simdjson (ondemand),8,2,414
