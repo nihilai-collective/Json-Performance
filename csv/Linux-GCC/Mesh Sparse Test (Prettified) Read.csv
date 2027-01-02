@@ -1,0 +1,11 @@
+# Mesh Sparse Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,3362.94,302348,0.299367,0.044515,1.31081e+08,1.08758,5.47421,0.967694,0.000962021,160,5035.05ms,1066167
+Jsonifier (two-stage),Loss,true,2997.4,339219,0.379377,0.22045,1.32493e+08,1.21001,5.87149,0.894225,0.00141829,80,5576.96ms,1066167
+simdjson (ondemand),Loss,true,2879.46,353114,0.379189,0.0976162,5.37852e+07,1.26647,6.30793,0.83966,0.000296483,30,5742.88ms,1066167
+simdjson (reflection),Loss,true,2837.65,358317,0.119125,0.0114014,1.16606e+08,1.28654,6.45282,1.01983,0.000249109,640,5801.6ms,1066167
+Glaze,Loss,true,2746.29,370236,0.239653,1.28203,2.51926e+08,1.33381,6.55176,1.28601,0.00214543,320,5945.69ms,1066167

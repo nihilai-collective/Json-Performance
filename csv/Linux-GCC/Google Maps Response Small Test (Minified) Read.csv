@@ -1,0 +1,11 @@
+# Google Maps Response Small Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,1667.91,2510.1,0.434325,0.609243,3565.61,2.31312,8.78132,1.57054,0.00302202,30,8895.74ms,4390
+Glaze,Loss,true,1300.94,3218.15,0.147403,0.327335,14401.4,2.96618,13.1359,2.70067,0.00330723,640,8948.31ms,4390
+Jsonifier (two-stage),Loss,true,1272.74,3289.47,0.368154,0.133202,375449,3.00831,11.5722,2.23637,0.00579762,2560,8935.36ms,4390
+simdjson (reflection),Loss,true,1045.74,4003.5,0.315715,0.0599116,4792.81,3.66607,12.1485,2.16287,0.00633257,30,9017.93ms,4390
+simdjson (ondemand),Loss,true,915.125,4574.93,0.145926,0.191984,3565.51,4.18279,15.0752,3.0082,0.00585137,80,9072.91ms,4390

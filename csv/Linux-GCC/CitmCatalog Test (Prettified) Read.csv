@@ -1,0 +1,11 @@
+# CitmCatalog Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,2873.59,382295,0.104819,0.0187688,1.02768e+08,1.27357,5.36585,1.0953,0.00632119,640,6068.29ms,1151920
+Jsonifier (two-stage),Loss,true,2783.98,394599,0.110214,0.0540894,1.21049e+08,1.30459,4.82323,0.908582,0.00585001,640,6246.61ms,1151920
+simdjson (reflection),Loss,true,2532.74,433742,0.291476,0.0314518,1.27867e+08,1.44522,5.29858,0.943641,0.00551454,80,6758.28ms,1151920
+simdjson (ondemand),Loss,true,2250.61,488115,0.291253,0.0101272,1.61687e+08,1.62133,5.99875,1.03564,0.00613691,80,7433.14ms,1151920
+Glaze,Loss,true,1876.87,585314,0.0791397,0.178692,1.37324e+08,1.94549,8.54159,1.62131,0.00732668,640,8682.74ms,1151920

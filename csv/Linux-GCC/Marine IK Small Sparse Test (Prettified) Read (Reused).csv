@@ -1,0 +1,11 @@
+# Marine IK Small Sparse Test (Prettified) Read (Reused) Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,15011.8,1159.08,0.324662,0.471563,566.43,0.275274,0.736202,0.106276,0.000439847,40,8777.7ms,18245
+Glaze,Loss,true,9092.45,1913.65,0.260689,0.221791,121697,0.43163,1.53741,0.226144,0.000667869,4890,8829.77ms,18245
+Jsonifier (two-stage),Tie,true,8167.1,2130.47,0.395118,0.285936,346510,0.473823,1.54201,0.106605,0.000494743,4890,8835.14ms,18245
+simdjson (reflection),Tie,true,8104.16,2147.02,0.398051,0.359992,186977,0.482256,1.87547,0.251083,0.000713594,2560,8846.23ms,18245
+simdjson (ondemand),Loss,true,7876.19,2209.16,0.774355,1.33263,23411.3,0.494072,1.87953,0.254097,0.000822143,80,8846.15ms,18245

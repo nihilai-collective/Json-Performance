@@ -1,0 +1,11 @@
+# Twitter Small Sparse Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,4736.48,766.728,0.538256,0.897997,83285.5,0.904824,1.94013,0.40205,0.0021097,4890,8710.73ms,3808
+Jsonifier (two-stage),Loss,true,4196.91,865.302,0.509294,1.46868,94969.1,1.00269,2.16676,0.236345,0.00263373,4890,8753.6ms,3808
+simdjson (reflection),Loss,true,3919.21,926.613,0.48939,1.46803,100558,1.0656,2.24186,0.311975,0.00362288,4890,8773.32ms,3808
+simdjson (ondemand),Loss,true,3593.28,1010.66,0.807642,0.210279,85282.5,1.15345,2.24606,0.308824,0.00404022,1280,8691.42ms,3808
+Glaze,Loss,true,2084.46,1742.23,0.410024,0.416957,249538,1.88016,7.47349,1.33666,0.00238724,4890,8791.74ms,3808

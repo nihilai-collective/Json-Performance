@@ -1,0 +1,11 @@
+# Mesh Small Sparse Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,1770.49,656.615,0.359066,0.245028,27181.8,2.48978,5.73011,1.05496,0.0103961,4890,8675.55ms,1219
+Glaze,Loss,true,1677.65,692.95,0.212345,0.137283,173.213,2.5968,7.23954,1.32896,0.00815217,80,8714.1ms,1219
+Jsonifier (two-stage),Loss,true,1558.86,745.756,0.2948,0.0369646,23635,2.7725,7.13866,1.08368,0.00983793,4890,8689.18ms,1219
+simdjson (reflection),Loss,true,1409.52,824.767,0.46254,0.271519,436.599,3.04066,7.34947,1.27892,0.013563,30,8683.22ms,1219
+simdjson (ondemand),Loss,true,1324.61,877.641,0.754303,0.765306,14024.1,3.17888,8.43724,1.38802,0.0100851,320,8705.6ms,1219

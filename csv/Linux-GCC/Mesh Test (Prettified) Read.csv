@@ -1,0 +1,11 @@
+# Mesh Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,1538.68,660812,0.071988,0.127183,1.44829e+08,2.37702,12.1081,2.2197,0.00450929,640,9629.35ms,1066167
+Jsonifier (two-stage),Loss,true,1519.68,669070,0.13828,0.041424,5.47825e+08,2.40293,11.2798,2.00952,0.00602642,640,9750.94ms,1066167
+simdjson (ondemand),Loss,true,1504.15,675978,0.0612817,0.0189317,1.09827e+08,2.42936,11.8452,1.8054,0.00191557,640,9865.27ms,1066167
+simdjson (reflection),Loss,true,1458.11,697323,0.134262,0.131474,1.40246e+08,2.50524,12.928,2.32457,0.00242371,160,5020.28ms,1066167
+Glaze,Loss,true,1259.51,807281,0.141296,0.232867,2.08175e+08,2.88964,14.8985,2.93092,0.00723437,160,5682.2ms,1066167

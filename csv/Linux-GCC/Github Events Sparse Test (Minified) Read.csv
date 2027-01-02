@@ -1,0 +1,11 @@
+# Github Events Sparse Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,7814.92,6508.12,0.17304,0.171161,620170,0.477214,1.42583,0.235979,0.000419378,4890,9319.28ms,53331
+Jsonifier (two-stage),Loss,true,7555.69,6731.41,0.336212,0.143546,1.31123e+06,0.494877,2.01211,0.244755,0.000517735,2560,9270.41ms,53331
+simdjson (reflection),Loss,true,6312.99,8056.47,0.201036,0.412427,1.28276e+06,0.591159,2.30774,0.334909,0.00108996,4890,9429.88ms,53331
+simdjson (ondemand),Loss,true,5508.92,9232.37,0.348209,0.207456,1.32287e+06,0.671347,2.46795,0.382329,0.00129838,1280,9602.99ms,53331
+Glaze,Loss,true,5239.66,9706.82,0.172278,0.132554,1.36748e+06,0.713611,3.26647,0.519923,0.000985024,4890,9603.03ms,53331

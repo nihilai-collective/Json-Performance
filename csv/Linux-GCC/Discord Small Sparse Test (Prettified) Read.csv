@@ -1,0 +1,11 @@
+# Discord Small Sparse Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,4284.48,1491.56,0.218666,0.0159204,851.009,0.942479,2.96389,0.609014,0.00149605,80,8746.77ms,6701
+simdjson (reflection),Tie,true,3659.28,1746.4,0.446229,0.0997487,19433.6,1.08813,3.19072,0.505447,0.00279436,320,8782.38ms,6701
+Jsonifier (two-stage),Tie,true,3611,1769.75,0.5818,0.196168,271402,1.08642,3.3404,0.494703,0.00160476,2560,8808.02ms,6701
+simdjson (ondemand),Loss,true,3479.43,1836.67,0.273195,0.50404,123117,1.13567,3.41875,0.56917,0.00300892,4890,8819.01ms,6701
+Glaze,Loss,true,1937.7,3298.03,0.195742,0.27642,1667,1.99045,9.21206,1.72213,0.00348829,40,8872.07ms,6701

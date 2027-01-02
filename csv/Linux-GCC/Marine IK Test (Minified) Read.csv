@@ -1,0 +1,11 @@
+# Marine IK Test (Minified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,635.561,2.75225e+06,0.294097,0.183841,2.6207e+09,5.74953,24.5022,4.90464,0.0272005,40,8875.66ms,1834197
+simdjson (reflection),Loss,true,577.747,3.02767e+06,0.146622,0.152238,1.57653e+09,6.29387,28.8223,5.64823,0.0177296,80,9716.86ms,1834197
+Jsonifier (two-stage),Loss,true,546.045,3.20345e+06,0.298477,0.00289904,2.7427e+09,6.68488,26.2614,5.19061,0.0353415,30,10283.4ms,1834197
+simdjson (ondemand),Loss,true,493.858,3.54196e+06,0.219782,0.178198,4.84799e+09,7.36014,30.8864,5.88437,0.0240065,80,5482.43ms,1834197
+Glaze,Loss,true,475.594,3.67799e+06,0.258857,0.0664755,2.71932e+09,7.66915,32.8495,6.55009,0.0354867,30,5677.17ms,1834197

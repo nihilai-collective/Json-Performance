@@ -1,0 +1,10 @@
+# Uint64 Test Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,661.053,724176,0.0827335,0.0543922,1.14869e+08,5.5024,13.1673,2.07044,0.0812315,320,5197.63ms,501973
+simdjson (reflection),Loss,true,435.923,1.09817e+06,0.0678791,0.0233274,1.77813e+08,8.36097,28.5348,6.38665,0.109332,320,7610.96ms,501973
+Glaze,Loss,true,431.423,1.10963e+06,0.0829788,0.133435,1.35646e+08,8.44167,23.1399,3.1909,0.100324,160,7638.39ms,501973
+simdjson (ondemand),Loss,true,208.303,2.29819e+06,0.129686,0.096536,7.10631e+08,17.4618,73.5697,13.8981,0.104967,80,7464.09ms,501973

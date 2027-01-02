@@ -1,0 +1,11 @@
+# Apache Builds Small Sparse Test (Prettified) Read Test Results 
+#**CPU:** Intel(R) Xeon(R) 6975P-C-AVX512
+#**OS:** Linux-7.0.0-1021-aws
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Instructions/Byte,Branches/Byte,Branch Misses/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier,Win,true,2528.97,1270.82,0.315853,0.136487,78786.1,1.60559,4.48013,0.827598,0.00356945,4890,8711.04ms,3370
+Jsonifier (two-stage),Tie,true,2341.56,1372.54,0.401339,0.454448,148381,1.71709,4.76796,0.810982,0.00345209,4890,8724.83ms,3370
+simdjson (reflection),Tie,true,2295.62,1400.01,1.08731,1.0592,148304,1.74249,4.26528,0.6819,0.00484931,640,8756.95ms,3370
+simdjson (ondemand),Loss,true,2196.72,1463.04,0.147423,0.125753,372.163,1.83879,5.24718,0.991988,0.00446588,80,8760.78ms,3370
+Glaze,Loss,true,1900.83,1690.78,0.230242,0.128805,606.179,2.10248,8.44184,1.58902,0.00267062,40,8730.7ms,3370
