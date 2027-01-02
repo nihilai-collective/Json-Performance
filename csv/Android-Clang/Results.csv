@@ -1,0 +1,13 @@
+# Json-Performance: Generic Parsing & Streaming vs simdjson On Demand (SVE2, Pixel 10) Stage Results
+#CPU: Google Tensor G5 (Cortex-X4)-SVE2
+#OS: Android-16
+#Compiler: Clang-23.1.6
+
+# Json-Performance: Generic Parsing & Streaming vs simdjson On Demand (SVE2, Pixel 10) Stage Config
+
+ClearCpuCachesBeforeIterations,MeasuredIterationCount,MaxIterationCount,IncludeNonConvergedResults,ConvergenceThreshold (%),MaxTimeInS,RseThreshold (%),MaxK,MinK
+true,100,100000,true,2.5,5,5,100000,30
+
+Library,Wins,Ties,Losses
+Jsonifier (generic),385,5,34
+simdjson (ondemand),34,5,385
