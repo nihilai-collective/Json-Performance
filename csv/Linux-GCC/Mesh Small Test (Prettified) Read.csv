@@ -1,0 +1,11 @@
+# Mesh Small Test (Prettified) Read Test Results 
+#**CPU:** AMD EPYC 9V45 96-Core Processor-AVX512
+#**OS:** Linux-7.0.0-1024-azure
+#**Compiler:** GCC-16.2.0
+
+Library,Position,Converged,Throughput (MiB/s),Latency / Run (ns),RSE (%),Mean Convergence (%),Variance,Cycles/Byte,Window Samples,Total Run Time,File Size (Bytes)
+Jsonifier (two-stage),Win,true,2047.86,1004.5,0.0458657,0.312609,33.9623,1.17545,160,103.366ms,2157
+Jsonifier,Loss,true,1694.69,1213.83,0.0453088,0.732098,96.7907,1.42872,320,125.035ms,2157
+simdjson (ondemand),Loss,true,1377.21,1493.66,0.0506649,0.152287,183.26,1.76519,320,152.708ms,2157
+simdjson (reflection),Loss,true,1328.99,1547.85,0.106323,0.333755,108.336,1.82974,40,156.881ms,2157
+Glaze,Loss,true,1289.56,1595.17,0.138129,0.0558665,194.199,1.88755,40,163.922ms,2157
