@@ -63,8 +63,8 @@ set(SIMDJSON_SKIPUTF8VALIDATION ON CACHE BOOL "" FORCE)
 
 FetchContent_Declare(
   simdjson
-  GIT_REPOSITORY https://github.com/simdjson/simdjson.git
-  GIT_TAG e14847559bdd31d52273a5ac0435fa0cfc7ac4d4
+  GIT_REPOSITORY https://github.com/nihilai-collective/simdjson.git
+  GIT_TAG 94398f45f5f7fc19378015ac81098f45d76aa70c
 )
 FetchContent_MakeAvailable(simdjson)
 getCommitHash(${simdjson_SOURCE_DIR} SIMDJSON_COMMIT_HASH)

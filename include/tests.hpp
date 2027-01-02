@@ -103,7 +103,7 @@ namespace tests {
 
 	consteval auto make_section01() {
 		return benchmarksuite::string_literal{ "#### Here are the commits we used:\n----\n" + make_commit_row<"Jsonifier", "nihilai-collective/Jsonifier", JSONIFIER_COMMIT>() +
-			make_commit_row<"simdjson", "simdjson/simdjson", SIMDJSON_COMMIT>() };
+			make_commit_row<"simdjson", "nihilai-collective/simdjson", SIMDJSON_COMMIT>() };
 	}
 
 	template<benchmarksuite::string_literal test_name_new_graph, benchmarksuite::string_literal test_name_new_json> consteval auto generate_section() {
